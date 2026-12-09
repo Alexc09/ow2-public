@@ -1,0 +1,47 @@
+Sombra: Recon, not Flanker - your output is other people's kills (5.6 assists vs a 1.6 role average), not your own damage. Default position: a soft offangle 12-15m from the enemy front line with cover between you and their longest-range hero - 15m is both your max hack range and where your gun's falloff starts, so a hack prism appearing is a free rangefinder. Target by range, not role: an out-ranging backline (Ana/Zen/Ashe/Widow/Hanzo) is your priority; short-range/slippery heroes (Lucio/Moira/Kiriko/dive tank) you don't chase, you beam them from a position they can't contest. Hack for denial and baited cds, not just for a kill you can't finish - a forced cd is a won trade even at 0 dmg. Translocator is your only disengage, never an engage.
+- Hack's 1s ability lockout expires before your kill lands every time - play for the 8s reveal/Opportunist window, not the silence.
+- Interrupting your own hack without taking dmg costs zero cd - feint it to bait Matrix/Deflect/a bubble, then land the real one.
+- Hack cancels channeled ults (Whole Hog, Barrage, Deadeye, Coalescence, Rez) and destroys Immortality Field, drops Petal Platform/Sigma barrier/Ball's Roll/Lucio's Crossfade. Does NOT stop weapons or transformation ults (Blade, Visor, Primal Rage) - only the abilities inside are locked.
+- Unstoppable (Orisa Fortify, Mauga Overrun) blocks the lockout but not the reveal or the 20% Opportunist amp - still worth hacking those two for the dmg, not the silence.
+- Virus's DoT is armor-piercing and cannot headshot - use it on cd always, even unhacked, even at range - free dmg, refreshed antiheal, a Recon reveal, ult charge.
+- Virus's crit is an ability crit - untouched by the Bruiser 25% crit reduction and ignores Fortify. Against Mauga/Orisa/Hog/Zarya, Virus is the shot that matters, the gun is filler.
+- Translocator: throw at your feet for a phased invuln + a full cleanse (antiheal, burn, Discord, hard CC). Airborne it resolves through hook/charge/sleep/shatter/grav and strips them.
+- Stealth breaks on any fire/melee/Virus/hack-a-hero. Decloak within 0.75s of entering it and there's no fade-in delay - this is what makes translocate > EMP unreactable.
+- Stealth is transit, not a place to live - every second cloaked is a second not shooting/hacking/pressuring. If Virus is off cd at the end of a fight, you spent it invisible.
+- EMP dmg = 25% of CURRENT hp - a softener, not a finisher. No ult charge for 5s after cast - plan your next play around that dead window.
+- Don't farm the enemy tank for EMP charge - 40% less ult/perk progress off tank dmg, the slowest way to charge it.
+- Hack packs on the ENEMY's rotation before every fight - 45s of denial beats the 2.5s respawn cost to you.
+- Sequence Hack > Virus > track, never Virus first - it announces you and un-doubles its own impact. If your target's already in your face, skip the hack, shoot, force the panic cd, hack the recovery instead.
+- Reload (1.2s) can be cancelled by starting Hack. 60 rounds = 3s of fire, never start a duel below ~25 ammo.
+- Trading cds is your real value - bait a Suzu/lamp/Fade/bubble for free and you won that fight even at 0 dmg on the board.
+- Won fight: don't chase the last kill, reposition to their side of the next fight's geometry and hack packs there. Lost fight: leave early at 150+hp with Translocator in hand, don't die last or alone.
+- Don't use Translocator as an engage - it's your only disengage. Most metal-rank deaths come from throwing it INTO the enemy team hoping for a pick.
+- Perks: CTRL ALT ESC is the default. Take Encrypted Upload only vs hard decloak-punish comps (Cassidy/Brig/Mei/Torb) or a coordinated dive setup. Viral Replication is a near-auto-take - no cost or condition you weren't already meeting.
+- Maps: Best Push/Flashpoint (Esperanca, New Queen Street, Suravasa) - long rotations and parallel routes turn your stealth reposition and pack denial into real value. Worst King's Row/Lijiang/Rialto - short-sightline brawls put your 225hp and 15m range inside everyone's damage, no offangle exists.
+  Ilios: on Lighthouse, hack the mini health pack near the far ledge and hold your Translocator up there as an anchor - off-angle and spam indefinitely without ever needing to build toward EMP (Spilo).
+  Oasis: fake-rotate down the University basement to bait the defense into covering it, then pull back and hit the real push through the main lane.
+  Havana: flank through the Stage 1 side-street doors on defence - most teams only watch the street and miss the extra entry points into the plaza.
+  Route 66: large health packs sit at the Point-1 left tunnel, the Gas Station interior, and the motel/garage - exactly where flankers loiter, so pressure those packs hard.
+  Blizzard World: loop around the market stalls to flank while your tank pressures the front, forcing the defense to split attention.
+  Paraiso: throw your Translocator up and over the mega-health-pack back alley to wrap fully around to the enemy backline - the map's best late-fight flank route.
+  Esperanca: deny the map's plentiful side-street health packs while you flank, and hide your Translocator in the hidden back streets to survive indefinitely off them.
+  Aatlis: from Station, wrap fully behind the enemy high ground via the far-side underneath route past the mega health pack near the coast.
+  New Junk City: the underneath route past the side toxic rooms is an unwatched flank routed through a mega health pack.
+- Swap if: the comp can't convert a 3s window (double sniper, long-range poke) - every EMP becomes a waste and your hacks have no follow-up.
+- Pairs with: DMon/Winston/Ball dive (the loud distraction lets you work their 4 o'clock), Zenyatta (feeds him Discord targets), Kiriko (Kitsune Rush after an EMP strips their escapes), Torbjorn (his turret covers the flank you can't watch).
+- Winston: hardest tank matchup - 360° bubble escapes your channel, Tesla tracks you regardless of movement, his dmg cancels your hack passively.
+- Wrecking Ball / Mauga: your best tank fights - Ball loses all mobility on hack, Mauga has no answer to Virus's non-reducible crit and a giant hitbox.
+- Orisa: Fortify blocks the lockout but not the reveal/amp/crit - hack her for the damage, not the silence.
+- Zarya: can't be hacked while bubbled, one bubble eats your whole EMP and feeds her energy - bait both bubbles out with gunfire and Virus first.
+- Brigitte: hardest matchup in the game - Inspire survives hack, Shield Bash deletes your channel, her sustain outpaces a solo dive.
+- Baptiste: stacks hp faster than you remove it - play to bait lamp, not to kill him.
+- Moira / Kiriko / Lucio: don't hunt them through their team - lock-on dmg interrupts your channel, Fade/Suzu/Swift Step cleanse or outrun the combo.
+- Junkrat: near-unwinnable by design - splash beats your 225hp with zero mitigation, Steel Trap cuts your escape and can be dropped on your Translocator.
+- Pharah / Widowmaker: your best DPS matchups - hack strips Hover/Jump Jet and she falls; Widow is dead once you close.
+- Juno / Mercy: your best support targets - hack removes Juno's mobility wholesale, Mercy without Guardian Angel is a stationary 225.
+- D.Va: hack her the moment she commits Boosters - she can't cancel them and the hack strands her out of position (Questron).
+- Reinhardt: don't hack him, just shoot the shield - hacking a Rein wastes the cooldown on the hero least punished by it (Questron).
+- Sigma: time the hack to his shield placement, not to him - catching the barrier mid-cast denies the whole cooldown (Questron).
+- DVa: undersold threat - Matrix denies your gun outright and her mobility holds your off-angle honest. Kajor's blunt take on Sombra from the other side: "there is no smart way to counter Sombra, just use cover" - and armored mobile tanks good at marking DPS angles (DVa by name) are the real answer.
+- Freja: a threat not in the counter tables - her low hp and zero CC mean she has no answer once you're on her (Kajor: "how do I deal with this broken hero? it's Sombra"), and pro Freja bans dropping alongside Sombra bans confirms it. Her own dash can still carry her clear of your burst mid-cast - confirm the kill window before committing Virus.
+- Stealth uptime is a stat to minimise, not maximise - use the least stealth possible; Awkward tracks his own invisibility time deliberately to keep it low.

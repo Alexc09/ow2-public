@@ -1,0 +1,53 @@
+D.Mon: Stalwart melee sword-and-shield Brawl/Dive hybrid - a space-decider, not a frontline hold. Never walk main like Reinhardt; her mobility exists to choose where the fight happens. 3-question engage checklist before boosting in: a. can you reach the target without exploding b. do you have fuel to get in AND out c. will your team actually capitalize off you being in their backline. No trigger = hold the boost, she loses badly forced to fight multiple people alone. She has no one-shot combo - she wins through sustained poke/swing pressure and patient wear-down, not a single clean kill window. Treat Propulsors fuel like Kiriko's Suzu - a life-or-death resource, never spend it just to cross distance.
+- Plasma Saber pierces barriers and Negate Projectile - swing through shields freely. Only Ignore-Melee effects (Deflect, Javelin Spin) stop it, so don't swing into a Genji mid-Deflect.
+- Power Barrier blocks ranged only, not movement, and melee still pierces it. It's a bridge for a dangerous 5-10m gap, not a Reinhardt-style survival tool - drop it the instant you've arrived, don't hold it up all fight.
+- Propulsors give a big speed boost but no vertical lift - you can't contest elevated high ground with them, only close horizontal distance. They stack with Power Barrier's speed penalty for a net gain, so push both together when crossing open ground.
+- Fusion Repeater disables the sword while active - cancel it early the instant a melee target is in range to get the sword back immediately instead of waiting out the full duration.
+- Surging Strike only fires while the barrier is up and drops the barrier instantly on use, and doesn't consume fuel. Use it as a reposition/disruption tool as much as damage - knock a fleeing enemy back toward your own team, interrupt a channel, or close the last few meters a swing can't reach.
+- Swing cadence: swing -> barrier-flash -> swing -> barrier-flash lets you reposition/mitigate chip mid-swing without needing to block every hit (armor absorbs a lot) - execution-dependent tech, verify per patch.
+- Never use quick-melee as a finisher unless the saber is genuinely disabled - it's a slower animation than a saber swing.
+- Breakpoints: two saber swings + Surging Strike deletes most 200-250hp squishies who don't peel in under 2s. Limit Break's damage amp turns a normal swing into a much bigger hit - factor this when judging if a marked target survives your follow-up.
+- She takes full headshot/crit damage in mech form, no built-in crit reduction (unlike Bruiser tanks) - barrier discipline against enemy DPS angles matters more than her HP total suggests.
+- First-fight: poke at range with Fusion Repeater before committing melee - every shot builds ult and forces a reaction. Bait a defensive cd (Suzu, Immortality Field, Fortify) with a Surging Strike feint or aggressive boost-in before committing for real.
+- Taking space: flank left/right around the enemy tank rather than contesting head-on. Boost an isolated backline target, drop the barrier between them and their team, start swinging - forces the enemy tank to turn and peel, opening your team's push.
+- Ask "how do I get out?" before every dive - never spend the entry resource without a planned exit.
+- No-burst wear-down loop: play it reserved, bait cds, then go in - repeat the poke/swing cycle until the target breaks rather than expecting one clean confirm.
+- She has no burst one-shot - thrives on staggered fights, isolating one target at a time. If ahead, keep isolating; if behind, group up and use the barrier to protect your own backline while resetting.
+- Formation dictation: her constant lateral pressure forces the enemy to keep someone on "D.Mon-watch," passively freeing your DPS/supports - measure her value by attention stolen, not kill count.
+- Perks: Beast Within (barrier heals off saber hits) is the default pick vs brawl comps/other melee tanks. Meka Mobility (reduced fuel drain) suits dive/flank comps, extends mobile-shield uptime. Overstrike (lifesteal on Surging Strike) into brawl-heavy matchups for self-sustain. Focused Fusion (zero-spread hitscan poke) vs poke/high-ground comps (Pharah, Freja, Widowmaker, Junkrat) you can't consistently close on.
+- Limit Break pierces barriers and grants self-overhealth - hold for a clump, don't burn it on one isolated squishy unless you need the overhealth to survive.
+- Don't hold Limit Break "until the shield breaks" - it pierces barriers, use the instant the enemy group commits behind a shield.
+- Call Mech: castable mid-air, use height to drop onto backline targets with the knockback. Fully charges on Resurrect. Loses value popped reactively without positioning - save for a drop-in opportunity.
+- Don't stand in main holding the barrier like Reinhardt - the single most repeated "playing her wrong" note; the barrier is built for her own repositioning, not team-wide soak.
+- Don't spend all Propulsors fuel just to cross distance, leaving nothing to escape once committed.
+- Don't dive a fully-grouped enemy team with all cds up - she creates picks against isolated targets, she doesn't win 1v5s.
+- Maps: Best mid-range maps with multiple flanking corridors around a central choke (King's Row side routes, Circuit Royal midpoint flanks). Worst maps with prominent elevated perches she can't contest quickly (Hollywood's first-point balcony, Junkertown's cart high ground) - no vertical Propulsors lift, no jump tool.
+  Samoa: Volcano's cramped platform and Downtown's shop chokes - your sustained pressure and healing-cut damage overwhelm both before an enemy poke shell can set up, so commit through rather than trading at range
+  Dorado: your sustained pressure is what breaks the first choke at the balcony standoff - push it early instead of waiting for a poke partner to win the sightline war first
+  Junkertown: hold back through the open stages, take over once the fight compresses into Scrapyard's tight arena geometry on Stage 3
+  Rialto: use your frontline durability to force the bridge stalemate to break rather than trying to out-range the defense
+  Blizzard World: Charge through the side-alley shortcut directly into the payload-defending backline - a common, underused way to blindside a defense that hasn't rotated off the main street
+  Eichenwalde: the castle interior is tighter and turn-heavy - sustained brawl through the turns matters more here than the long sightlines that decide the bridge
+  Hollywood: on defense, anchor the front door of the building to the right of the point - there's little natural cover directly in front of the point for attackers to hide behind. On attack, push the backlot street-to-street through the cover-dense facades and finish once it compresses into the soundstage
+  New Queen Street: sustain through the open street's poke and win the close-quarters transit hub fight rather than trying to out-duel Junker Queen for the open lane
+  Runasapi: the temple gateway's close-quarters chokepoint rewards your sustained pressure once the walkway fight is won
+  Aatlis: the map's cover density lets you farm sustained short-to-mid damage safely - stay in that band instead of overextending into the open
+  Suravasa: the flank-dense, choke-heavy point design suits sustained brawl - deny flanks while a turret or poke partner holds the sightlines
+  New Junk City: the shortened forward-spawn runbacks favor a momentum tank - use faster respawn-to-point timing to win repeated point contests
+  Neon Junction: coverage here is thin and unverified (post-reveal, June 2026) - don't bank on any specific callout from it yet
+- Swap if: enemy comp is full poke/high-ground (Torbjorn, Illari, Bastion, Freja, Pharah, Junkrat) exploiting her lack of verticality - stay on high ground and poke her is the exact counter-read.
+- Pairs with: Zenyatta (Discord stacks additively with Limit Break's amp), Ana (Nano Boost multiplies against her own amp stack, Sleep Dart peels divers off her), Kiriko (Suzu cleanses CC that interrupts Call Mech/Limit Break, keeps pace with her flanks), Lucio (speed stacks with Propulsors, wall-ride keeps up). Anti-synergy: static low-mobility supports (Mercy without GA charge, solo Zenyatta) get stranded once she commits to a flank.
+- Mauga: Contested - he outsustains her pre-fight and shreds barrier/armor (Bootchop: slight edge), but can't beat her while Fusion Repeater is up; only peek her on its cooldown.
+- D.Va: Beats D.Mon on angles - Boosters reach the high ground and off-angles Propulsors can't (Kajor); Matrix is not the reason. Loses if she sits in front of D.Mon on flat ground.
+- Ramattra: Beats D.Mon face-to-face - Nemesis punches through Power Barrier, Vortex slows Propulsors (KarQ). Flips when his team splits and she outruns the form onto the backline.
+- Orisa: Beats D.Mon head-on - Javelin stuns the Limit Break wind-up, brute-forcing her is an instant loss (Winton). Fly around her onto her backline instead (Kajor).
+- Roadhog: Beats D.Mon once her barrier is down - a raised shield eats the hook from the front (Cyx), so he shoots the barrier first and hooks from the side.
+- Reinhardt: Roughly even - his shield and Fire Strike trade fairly evenly with her poke/melee.
+- Doomfist: Roughly even - near-neutral brawl-vs-brawl.
+- Junker Queen: D.Mon beats - JQ can't out-trade her sustain/mobility, can't do anything to outplay her in 6v6.
+- Zarya: D.Mon beats - her mobility lets her disengage before a bubble/charge combo lands, own dps out-races Zarya's ramp-up.
+- Sigma: D.Mon beats, her best matchup (KarQ) - Beast Within refills Power Barrier on every swing; his lack of self-mobility means D.Mon dictates engagement range.
+- Domina: D.Mon beats - D.Mon simply does more with a comparable brawl kit.
+- Hazard: D.Mon beats - her lateral mobility outmaneuvers his spikes/leap engage windows.
+- Wrecking Ball: Contested - creators say Ball beats her: she struggles vs vertical dives with nothing to swing at (Awkward, KarQ); counterwatch says D.Mon. Flips if Ball plays for solo kills.
+- Winston: D.Mon beats hardest on counterwatch only (low confidence, flips on high ground) - his dive tools get eaten by her barrier + high sustain, she out-trades him in melee once he's committed.

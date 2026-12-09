@@ -1,0 +1,47 @@
+Mercy: Medic sub-role - single-target sustained healer with zero AoE, zero shield, zero burst outside Flash Heal, and the only kit in the game that revives a dead ally to full hp. Pre-plan who you're pocketing before every fight and say it out loud. Flick beam modes with intent: heal when someone's dying, damage-boost during specific burst windows (headshot combos, a DPS mid-ult, a hooked finisher), not passively while they chip. GA before you die, not after - bank it, don't burn it reflexively on every visible ally. Never float in open sightlines; a dead Mercy heals nobody and costs your team Resurrect for the rest of the fight.
+- Caduceus Staff heals through walls once you've had LOS and lingers briefly if the target breaks it - hold the tether through peeks and short cover breaks, no need for constant eye contact
+- Damage beam must be actively applied the instant the boosted shot fires to count, since it doesn't stack with itself - DoT ticks (Dynamite/Virus/Carnage) are boosted only if you're amping when the tick lands, not when it's thrown
+- Anti-heal cuts your real HPS hard on both allies and your own self-heal - don't assume a tagged target is getting a clean beam
+- Flash Heal hits whoever your staff is already locked onto and doubles in value on a target under 50% hp - fire it proactively on predictable incoming burst, not only as a panic button
+- Blaster is a projectile, not hitscan - lead moving targets. Swapping to it costs a beam tick every time (a brief lockout), so don't pull it reflexively
+- Blaster is an execute tool for finishing sub-100hp targets or an exposed turret - never treat it as a primary damage source
+- Set GA to prefer facing target in settings - it changes where you actually land (Niandra)
+- GA's cooldown doesn't start until flight ends - jumping or crouching mid-flight extends the flight and can't be cancelled, pushing your real recovery well past the base cooldown. Don't jump/crouch during a GA you want back quickly
+- GA cannot target an ally within 5m of you - keep separation or you lose the ability to re-engage GA on your own patient
+- Cancel GA early if the destination looks contested - arriving on top of your ally puts both of you in the kill zone; play behind allies, not in front
+- Resurrect isn't interrupted by losing LOS mid-cast once started, only by stun/knockdown/hack - you can duck behind cover after beginning the cast. Its cooldown doesn't reset if you die, and it grants zero ult charge
+- Res: ping the corpse first - it marks it for your team and confirms you're committing (Niandra)
+- Track who killed the ally and how before committing to Res - the revived ally can't act again for a beat, so don't res into a still-hot fight or an already-lost 2v5
+- Angelic Descent lets you feather your fall rate (tap-hold Jump repeatedly) to throw off snipers tracking your descent
+- Target priority under pressure: your life > your primary heal target's life > everyone else. Disengaging from a dying ally you can't save is correct, not cowardly
+- Healing a full-HP tank generates far less ult charge/perk progress than healing a squishy - pocket-healing a topped tank is close to the worst use of your GCD; switch to damage boost when your frontline doesn't need topping
+- Don't default to topping an already-healthy beam target out of habit when a different ally out of range actually needs help - switch to damage boost until you can reach them
+- Damage-boost then swap beam mid-burst: boost the shot that matters, heal between, rather than committing the beam to one ally for the whole fight (Niandra)
+- Boost during specific burst windows (a hitscan's headshot combo, Zen's charged right-click, a hooked target about to die, a DPS mid-ultimate) - passive boosting on chip damage loses value to just topping your tank
+- Position on the third line behind BOTH your tank and co-support, not solo in a corner - your whole kit (GA, Flash Heal, beam retention) needs allies nearby
+- Your beam reveals your position even when you personally can't be seen - withhold it entirely on a target you don't want to give away (e.g. an invisible Sombra ally)
+- Valkyrie gives free flight, infinite Blaster ammo, chained healing/boost to allies in LOS nearby, and roughly doubles your GA and staff range for its duration
+- Valkyrie is a tempo ultimate not a burst button - use it to swing an already-favorable fight or right after your team lands an entry pick, not as a reset from a losing position
+- Valkyrie generates zero ult charge from your own healing while active - if the fight's already won, hold off topping people up until it ends so the heal ticks count toward your next Valkyrie
+- Don't stand still in Valkyrie - it's your only defense against hitscan/ults (Tactical Visor, Self-Destruct); stay in erratic motion
+- Take Angelic Resurrection (minor) essentially always - it still triggers even on an interrupted Resurrect cast
+- Take Chain Boost (major) over Double Dose almost always - the extra ally link beats Double Dose's math, since its second Flash Heal charge comes with a reduced base heal on staggered cooldowns that can lock you out for a long stretch
+- Angelic Resurrection over Winged Reach; Chain Boost over Double Dose (Sirenoboi)
+- Winged Reach only on very open maps (Circuit Royale, Junkertown) for the extra GA range - most brawl/CQC comps want Angelic Resurrection instead
+- Maps: Best Circuit Royale, Junkertown - open sightlines with multiple flank routes to cover, room for long GA chains and boost value vs hitscan. Worst tight-corridor brawl maps and the Lijiang Control Center white room - nowhere to retreat to, run over by dive/brawl
+  Ilios: you're one of the heroes who can escape the pit even after a knockback since GA gets you back out - don't write a fight off the instant you're knocked in
+  Lijiang Tower: Garden's jump-only middle gap is yours with a mobile ally - a Pharah+Mercy pocket bypasses the ground fight entirely to hit the backline from an unexpected angle
+  Shambali Monastery: on Point 2 the right-side flank window catches almost everyone rotating through it - your GA mobility is one of the few things that gets you past it clean
+  Numbani: on defense first point, hold Top for the close-range choke - the far bridge/walkway sightline position is for your ranged healers, not you
+  Numbani: a damage-boosted Pharah+Mercy or Soldier+Mercy pair taking the one balcony on the final stretch collapses a defense that has nowhere else to hide from that angle - look for that pick when you have the sightline
+- Swap if: enemy is heavy dive/hard-CC (Sombra hack chains, Winston/DVA/Ball isolating you) with no ally ever in GA range, or your backline is already double-immobile and getting run down
+- Pairs with: Kiriko (covers flanks/snipers that punish your low frag threat), Lucio (mobile healer complements your single-target lock), Baptiste (higher raw sustain, safer Mercy-Zen). Anti-synergy: double-immobile-support comps (Ana/Zen, or Moira/Lifeweaver) - none of the three can reposition fast enough under dive
+- Best tank pairings: Reinhardt (easy to keep topped, hide behind shield while resing), Sigma (low maintenance, boost his Gravitic Flux), Zarya at high energy (her barrier crosses gaps safely, boosted high-charge beam is huge damage)
+- Widowmaker: one-shot headshot threat - never float in open sightlines
+- Sombra: Hack disables GA and Resurrect entirely - the moment you're not hacked, GA away immediately
+- Genji: Swift Strike is shorter range than your GA cd - with an ally nearby you should be able to escape a 1v1
+- Dive DPS/tanks (Tracer, Winston, DVA, Ball): isolated Mercy is a free kill - always keep an ally within GA range
+- Roadhog: Chain Hook one-shots you in the open - always keep an ally or barrier between you
+- Zarya: her beam pierces barriers - standing near the front line while your team fights her is unsafe even behind cover
+- Enemy Lifeweaver: mostly passive, rarely threatens you directly - force him off Petal Platform with your Blaster during Valkyrie
+- Enemy Mercy: avoid dueling unless she lacks Valkyrie and you have it - otherwise let your team handle her while you boost

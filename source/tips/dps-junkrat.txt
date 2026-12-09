@@ -1,0 +1,46 @@
+Junkrat: Brawl/area-denial specialist - the most lethal hero in the game at 0-15m, and close to useless past 20m. a. Spam/soften - pre-fight, chip the frontline from a safe angle to force cds b. Explosive duelist - once the fight breaks, mine in, land the combo on an isolated target, retreat. You flow between both modes multiple times per fight. Your job is finding the small room nobody wants to enter, not out-damaging a hitscan on an open sightline. Grenade > Mine > Melee is your 250hp kill - two directs alone no longer do it.
+- Frag Launcher splash falls off between 0.5m and 2m from impact, and velocity decays each ricochet, tightening the arc - long sightlines turn a miss into a low-value bounce, but up close every miss still splashes.
+- Two directs (90) do not kill a 250hp hero anymore, and neither does direct+mine (165) - you need a splash tick, a second projectile, or a trap tick riding along.
+- Concussion Mine launches at a fixed 45-degree angle regardless of your facing or position, so mine+jump gives momentum in any orientation. It deals no self-damage, so it's a pure mobility/engage/escape tool with zero downside beyond the cooldown.
+- Steel Trap roots and hinders for 2.5s, but Fortify, Life Grip and Translocator all cleanse or escape it - don't rely on trap to hard-lock those matchups.
+- RIP-Tire falls off hard past 10m from detonation - it's a point-blank execute, not an AoE nuke at range. Drive it to kill whoever's actively threatening you, not blindly toward the backline.
+- Total Mayhem (death passive): dying with a full clip drops it as up to 300 dmg of live grenades - don't pointlessly dump your clip before you expect to die; an aggressive all-in death still threatens the zone you die in.
+- 225 bracket (Widow, Sojourn, Kiriko, Mercy, Moira, Pharah, Sombra, Lucio): two directs (90) is not a kill. Direct+mine (165) still isn't. Trap(100) + one direct(45) + any splash = kill.
+- 250 bracket (Ashe, Cass, Genji, Hanzo, 76, Ana, Bap): the one-shot combo is grenade > mine > melee - direct+mine (210) leaves them alive, melee (30) closes the gap and comes out fast enough to beat most escape cds if it lands before the mine's own boop animation registers.
+- Trap changes every breakpoint it touches - on 225 it turns a single frag into lethal, on 250 it turns direct+mine into lethal, and it removes their ability to strafe-dodge your follow-up.
+- vs tanks: direct hits lose value fast into armor/shields (plus 40% less ult charge/perk progress) - mine and trap are zone-control tools against tanks, not kill tools, except finishing a tank already below tire/mine threshold.
+- Every hit already suppresses incoming healing 30% on non-tanks - a grenade that doesn't quite kill still delays their next heal tick, worth factoring before committing the mine.
+- Vary blind-spam trajectories (ceiling, wall, corner) inside a room you can't see into - repeating the same bounce path lets the enemy find and dodge the one dead zone.
+- Pre-place a mine before rolling into an attacking round or before popping RIP-Tire - by the time the tire's 10s ends, that mine has recharged, netting effectively three mines across the sequence.
+- Time the combo to when your tank commits, not before - an early isolated push dies to the enemy's full cds with nothing to punish.
+- vs low-mobility comps you can afford long hard splits from your team - nothing punishes it. vs dive, stay close - you have almost no self-peel once your mine charges are spent.
+- Won fight: push the angle forward, don't overextend chasing a highlight kill once you've already won the exchange. Lost fight: back off and hold the choke you still control rather than dying to contest a lost room.
+- Mine doubles as an escape/reposition tool vs dive comps - hold one charge in reserve to cancel a displacement or gain vertical separation instead of spending both on engage.
+- When a duel costs your life either way, prioritize trading into a support over a DPS - a dead support stops healing and damaging for the rest of the fight window, a dead DPS only removes damage.
+- Don't walk into an engage on 1-2 nades - reload takes 1.5s. Specialist passive (1.5x reload speed for 3s after a kill) removes reload as a constraint during a kill chain.
+- Perks: Frag Cannon (major, near-mandatory) - +25% projectile speed tightens the arc, attacks your single biggest weakness. Mine Recycling only vs comps stacked with 225hp mine-comboable targets (Kiriko, Lucio, Freja) where you expect to chain kills.
+- Nitro Boost (minor, default): faster tire still one-shots every 225/250hp hero and is much harder to headshot down. Bomb Voyage only on compact chokes you jump-spam repeatedly, not to gap-close - on anything open, Nitro Boost wins.
+- Pull the ult only once both teams are already committed and engaged - an uncommitted enemy has every cd free to delete the tire for nothing.
+- Predictive grenade (the 'detonator' tech): throw at the enemy's likely retreat path, not at them - cutting off the safe direction forces a predictable dodge your follow-up punishes.
+- Time flanks to the visual cue of the enemy tank retreating or engaging - that's the moment attention shifts off you.
+- Drop trap + mine in front of your Tire before driving it in - the Tire's charge is already spent, so that's free extra damage.
+- Camping your own body after the Tire dies baits enemies who come looking for you into your mine radius.
+- Maps: Best enclosed rooms near objective - King's Row Hotel interior, tight Push/Hybrid mid rooms, compact chokes. Worst long-sightline poke maps - Junkertown, Havana, Circuit Royal, where the arc's travel time can't compete and you simply don't win the Widow duel from afar.
+  Oasis: land Rip-Tire near the choke funnels around City Center rather than driving it into the open point - you keep the ult from dying to random incoming fire while still threatening the choke.
+  Circuit Royal: the right-side lane is narrow enough that a single well-placed trap can shut it down outright - treat it as your flank route, not a group path, and combine it with the frontal push rather than replacing it.
+  Dorado: on Point 3, don't fully commit to holding high ground against a team punishing it with spam - bait the enemy tank into overextending onto you and shoot them in the back while they're forced to turn, so your own team can disengage cleanly.
+  Junkertown: weak on the open early stages - takes over completely once the fight reaches the Scrapyard's tight arena geometry on Stage 3.
+  Rialto: Stages 1-2, play the high ground fronting each bridge for the sightline war. Stage 3's tighter flank-building geometry favors a dive-adjacent push instead.
+  Shambali Monastery: the narrow bridges and stairway chokes reward a brawl entry, but the statue ledge, Point 2's right window and Point 1's back-area flank are real dive/flank routes - use them to deny sightlines, not to walk face-first into the choke.
+  Eichenwalde: walk the bridge as a unit with your tank, then dominate both castle-interior turns with sustained damage.
+  Hollywood: push the backlot street-to-street through the cover-dense facades, then finish once the fight compresses into the soundstage.
+  King's Row: the alley and tunnel chokes are your best friend for short, repeatable brawl engagements.
+  Paraíso: spam the two narrow spawn-transition crossings attackers must funnel through - minimal cover makes them dangerous to cross against your grenades.
+- Swap if: you're stuck on an open, long-sightline map or section (Junkertown mid, Havana, an open Escort second point) against a poke comp (Widow/Ashe/Hanzo) with no enclosed room to fight from - you lose every ranged exchange and your kit has nothing to offer there.
+- Pairs with: Sombra (+1.5% duo) - Hack denies their escape right as you land the combo. Winston (+1.2%) - his dive creates the close-range brawl your kit wants and draws attention off your angle. Jetpack Cat (+0.7%) - compounds simultaneous close-range pressure.
+- Anti-synergy on your own team: long-range poke comps built around Widow/Ashe/Hanzo waste you - you're the one hero who should be doing something completely different (short off-angles), and pairing without communication just gets you spamming a sightline you can't win.
+- Widowmaker, Ashe, Pharah, Echo, Hazard: your best counter targets - they lose to you once you close distance, but beat you comfortably from range, so the whole matchup is about who dictates the distance.
+- Genji-in-the-open: his dash doesn't remove Steel Trap's root, and up close mine+melee out-times his burst.
+- Tracer, Cassidy, Soldier: you win once closed - their falloff-free hitscan edge evaporates inside your kill radius.
+- Winston, Wrecking Ball: your mine and trap deny exactly the chokepoints these dive tanks want to use for engage.
+- Baptiste ruins you - Life Grip and Immortality Field remove your kill window entirely. Zenyatta ruins you if caught at mid-range - Discord plus his orb punishes you before you close. Kiriko ruins you - Suzu cleanses status and heals through your burst if you don't finish the combo in one window.

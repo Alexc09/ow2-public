@@ -1,0 +1,47 @@
+Mei: Area-denial Brawl - your terrain is your damage, not your beam. a. Split wall - bait an enemy into your effective range then wall behind them to cut them off b. Active-angle denial - wall off whoever's the biggest live threat, or eat an ult for free c. Rotation/spawn wall - thrown pre-fight to block poke and let your team close safely d. Positional wall - launch yourself to an angle nobody expects. Play second frontliner 10-15m off your tank, never a hard flank - your mobility is a 10s pillar and a 12s wall. Beam pierces bodies, DM, Deflect and Javelin Spin - hit the line behind the tank for anti-heal stacking, not the tank itself (40% less ult charge on tanks). Never let Ice Wall and Cryo-Freeze be down at the same time.
+- Beam pierces bodies, DM, Deflect and Javelin Spin, and every tick applies -30% antiheal (20x/s) through all of it - beam the line behind the tank for antiheal stacking on the supports, a bigger swing than focusing one target. Beam is blocked by barriers and does less to armor, so don't waste it on a shielded target.
+- Icicle: quick melee cancels the 0.4s recovery, so icicle-into-melee is strictly faster than meleeing alone at close range.
+- 175 (Tracer): icicle headshot alone (170) is 5hp short by design - always add a beam tick or second hit, two body icicles (170) also fail.
+- 225 bracket (Pharah, Widow, Sojourn, Sombra, Ana, Bap, Zen, Mercy, Moira, Kiriko): headshot + 10 ticks (0.5s beam), or two body icicles + 10 ticks.
+- 250 bracket (Ashe, Cass, Genji, Hanzo, 76, Junkrat): headshot + 15 ticks (0.75s), or three body icicles.
+- Deep Freeze combo (major perk): freeze with beam (1.05s vs non-tank), then land a headshot inside that window - kills everything through 285hp except mirror Mei/Torb/Bastion.
+- Cryo-Storm (major perk): use vs brawl tanks standing on top of you (Rein, Mauga, JQ, Hog) and on chokes they can't walk away from without giving up the objective - blocking near them can deal up to 280 free damage.
+- Deep Freeze vs dive/poke comps (your fights are 1v1 offangles, the combo converts a duel into a pick). Cryo-Storm vs brawl tanks and Push/Escort chokes.
+- Ice Wall: rotate perpendicular to seal a doorway, parallel to run a blinding wall along a sightline. The 12s cooldown starts on cast, not on death - plan your next wall off the cast timer, not when it breaks.
+- Isolate the enemy tank: wall behind him and his supports, boxing him with no heals. Broken wall is a one-way door - squishies fit through, Rein and D.Va's mech do not.
+- Skip walling tanks with vertical escape (Winston, Ball, Doom) - the wall becomes a ramp, not a box.
+- Wall cycle: wall -> aggress -> let it break/expire -> Cryo as the answer -> wall is back by the time you exit. Don't open aggression with a wall if Cryo is down - you have no exit.
+- Cryo-Freeze clears all cleansable debuffs and refills ammo while you block - stand next to your wall to reload for free. Use it to bait one specific enemy button (Widow headshot, Ana sleep/nade, Ashe dynamite, Hog hook combo, Pulse Bomb, D.Va bomb, Doom punch), not just to survive a lost fight - restored hp still feeds enemy ult charge and stagger.
+- Blizzard pierces barriers, payloads and Ice Wall (yours and theirs) and farms fastest off pierced squishies, not tanks - mag-dumping a tank is the worst ult economy in your kit (40% reduced charge), pressure then swap targets.
+- Don't chase someone sidestepping out of your 12m beam band - you've already lost that trade.
+- Cryo-Freeze counts as a physical barrier - it blocks Pulse Bomb, D.Va bomb and High Noon for teammates behind you, but it also blocks your own team's LOS if misplaced.
+- Wall can be thrown purely to buy 2-3s against a committed enemy ult (Coalescence, Sound Barrier, Transcendence) - even an imperfect wall works, then answer with your own team's ult.
+- Mei mirror: solo-wall the enemy Rein rather than trying to catch Rein+Mei together - forces their Mei to burn both Ice Block and Wall, netting you an hp and cooldown edge.
+- Before committing a kill wall on a tank, check your team can actually kill through it (e.g. Sigma still needs to land Rock) - otherwise it's a pressure wall, not a kill combo, don't overcommit.
+- Don't wall and drop into position on the same frame - wait a beat after the wall lands, then drop with Ice Block ready; doing both at once gets you two-tapped.
+- Diagnostic: you should almost never die with Ice Block up. When it happens, look for the pattern (usually greeding one extra shot on Reaper) and fix that specific habit.
+- The Mei+tank ult combo (freezing near your own tank to confirm kills) is an overcommit at high level but still fine at lower ranks - rank-dependent, not universally wrong.
+- Maps: Best enclosed corridor maps - King's Row, Hollywood, Rialto, Dorado (payload corridors with side rooms, every rotation is a 5s tax). Worst wide-open maps - Oasis, Ilios, New Junk City (open sightlines hand the round to Pharah/Widow and your wall blocks nothing that matters).
+  King's Row: wall the alleyway choke past the first point - it's narrow enough that one well-placed Ice Wall can stonewall a push outright on its own. Defending first point, hold the high-ground balconies over the open plaza and use Ice Wall to isolate a single target right at Main. The alley is your single best hold on the whole map - a wall there can buy minutes.
+  Nepal: on both Village and Sanctum, Ice Wall over the single entrance completely denies enemy access to the point for its duration - a strong hold-the-fort tool when defending a lead.
+  Circuit Royal: use your wall to break sightline dominance on the straightaways so your team isn't stuck trading face-first into the poke.
+  Eichenwalde: walk the bridge behind your tank as a unit, then wall to lock down both castle-interior turns.
+  Junkertown: weak on the open early stages - your wall and beam take over once the fight compresses into the Scrapyard's tight arena geometry on Stage 3.
+  Rialto: wall the bridge and doorway chokepoints - they convert directly into kill zones for you.
+  Watchpoint Gibraltar: weaker on Points 1-2's open ground, genuinely strong once the fight compresses into Hangar 18's interior on Point 3.
+  Hollywood: wall to hold the backlot street-to-street push through the cover-dense facades, then finish once the fight compresses into the soundstage.
+  Busan: MEKA Base's tight hallway rewards your wall punishing anyone caught mid-transition.
+  Midtown: play the tighter corridors near Grand Central and the final theater approach, where the map briefly compresses back into wall-favorable space.
+- Swap if: enemy comp is fully airborne (Pharah, Echo, Juno, Jetpack Cat) or the map/point is wide open (Oasis, Ilios) - a 12m beam and a ground-level wall can't punish anyone above you or seal empty space.
+- Pairs with: D.Mon, Torbjorn, Symmetra, Zenyatta, Junker Queen - all want a static zone with an enforced entry point, and your wall is that door. Ult combo with Graviton Surge, Earthshatter, Terra Surge, Minefield (holding targets reaches 100% freeze).
+- Anti-synergy on your own team: Lifeweaver, categorically - Tree of Life kills your pillars, Petal Platform lifts/blocks them, Life Grip un-isolates whoever you just walled off.
+- Mauga: you beat him hard - huge hitbox, no escape, wall-isolate melts his lifesteal since it can't outheal the antiheal you apply 20x/s.
+- Roadhog: you beat him - Cryo eats the hook combo outright, 4 icicle headshots is his whole pool.
+- Sigma: you beat him - Kinetic Grasp can't absorb a beam, his barrier can't cover a wall-split.
+- Zarya: you beat her - wall her off her team, wait out the bubble (shared cd), then beam; she has zero vertical mobility vs your 42% wall uptime.
+- Winston soft-counters you - his bubble blanks your beam at exactly your range, armor blunts icicles, and he can leave over your wall whenever he likes. Don't build a gameplan around walling a monkey.
+- Widowmaker beats you - 300hp dies to two body shots, answer with walls across her sightline not icicle duels.
+- Pharah, Juno, Jetpack Cat beat you - everything airborne; a 12m beam and ground wall can't punish flight.
+- Reinhardt is a stalemate 1v1 but your best wall target in the game - Shatter is blocked if he's standing on your wall.
+- D.Va's Matrix eats your icicles and Blizzard throw but not your beam.
+- Kiriko ruins you - Suzu hard-removes Blizzard's freeze from her whole team. Lifeweaver ruins you - Life Grip/Petal/Tree undo every wall play. Ban-priority tier vs you: Kiriko, Lifeweaver, Juno, Moira.

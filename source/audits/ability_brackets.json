@@ -1,0 +1,1757 @@
+{
+ "D.Mon": {
+  "Power Barrier": {
+   "bracket": "(meter, 5s to start recharging if broken)",
+   "aliases": [
+    "barrier",
+    "shield"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/14-dmon.md:14"
+  },
+  "Propulsors": {
+   "bracket": "(meter, lasts up to about 3.3s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/heroes/14-dmon.md:15"
+  },
+  "Fusion Repeater": {
+   "bracket": "(5s after it ends, lasts up to 4s)",
+   "aliases": [
+    "Repeater"
+   ],
+   "ambiguous": false,
+   "source": "source/heroes/14-dmon.md:16 (5s post-Sept; wiki still says 4s)"
+  },
+  "Surging Strike": {
+   "bracket": "(6s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/heroes/14-dmon.md:17"
+  },
+  "Limit Break": {
+   "bracket": "(amp lasts 5s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/heroes/14-dmon.md:18"
+  },
+  "Call Mech": {
+   "bracket": null,
+   "aliases": [],
+   "ambiguous": true,
+   "source": "source/heroes/14-dmon.md:27 (instant ult; same name as D.Va's)"
+  }
+ },
+ "D.Va": {
+  "Defense Matrix": {
+   "bracket": "(meter, lasts up to 3s)",
+   "aliases": [
+    "Matrix",
+    "DM"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/06-dva.md:13"
+  },
+  "Boosters": {
+   "bracket": "(4s after the flight ends, lasts up to 2s)",
+   "aliases": [
+    "boost"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/06-dva.md:14"
+  },
+  "Micro Missiles": {
+   "bracket": "(7s)",
+   "aliases": [
+    "missiles"
+   ],
+   "ambiguous": false,
+   "source": "source/heroes/06-dva.md:15"
+  },
+  "Self-Destruct": {
+   "bracket": "(3s fuse)",
+   "aliases": [
+    "bomb",
+    "mech bomb"
+   ],
+   "ambiguous": false,
+   "source": "source/heroes/06-dva.md:16"
+  },
+  "Call Mech": {
+   "bracket": null,
+   "aliases": [],
+   "ambiguous": true,
+   "source": "source/heroes/06-dva.md:17 (instant ult; same name as D.Mon's)"
+  }
+ },
+ "Domina": {
+  "Barrier Array": {
+   "bracket": "(14s from use, lasts 8s)",
+   "aliases": [
+    "Array"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/15-domina.md:10"
+  },
+  "Sonic Repulsors": {
+   "bracket": "(7s)",
+   "aliases": [
+    "Repulsors"
+   ],
+   "ambiguous": false,
+   "source": "source/heroes/15-domina.md:11"
+  },
+  "Crystal Charge": {
+   "bracket": "(7s from throw)",
+   "aliases": [
+    "Crystal"
+   ],
+   "ambiguous": true,
+   "source": "source/patch_notes/README.md"
+  },
+  "Panopticon": {
+   "bracket": "(lasts 5s)",
+   "aliases": [
+    "cage"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/15-domina.md:14"
+  }
+ },
+ "Doomfist": {
+  "Rocket Punch": {
+   "bracket": "(4s)",
+   "aliases": [
+    "Punch"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/11-doomfist.md:10"
+  },
+  "Seismic Slam": {
+   "bracket": "(6.5s)",
+   "aliases": [
+    "Slam"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/11-doomfist.md:11"
+  },
+  "Power Block": {
+   "bracket": "(7s, lasts up to 2.5s)",
+   "aliases": [
+    "Block"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/11-doomfist.md:12"
+  },
+  "Meteor Strike": {
+   "bracket": "(lasts up to 4s)",
+   "aliases": [
+    "Meteor"
+   ],
+   "ambiguous": false,
+   "source": "source/heroes/11-doomfist.md:13"
+  }
+ },
+ "Hazard": {
+  "Spike Guard": {
+   "bracket": "(meter, lasts up to 2.5s)",
+   "aliases": [
+    "Guard"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/13-hazard.md:11"
+  },
+  "Violent Leap": {
+   "bracket": "(5.5s from use)",
+   "aliases": [
+    "Leap"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/13-hazard.md:12"
+  },
+  "Jagged Wall": {
+   "bracket": "(12s from use, lasts up to 6s)",
+   "aliases": [
+    "Wall"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/13-hazard.md:13"
+  },
+  "Downpour": {
+   "bracket": "(root lasts 2.8s)",
+   "aliases": [],
+   "ambiguous": true,
+   "source": "source/heroes/13-hazard.md:14"
+  }
+ },
+ "Junker Queen": {
+  "Jagged Blade": {
+   "bracket": "(6s from throw)",
+   "aliases": [
+    "knife",
+    "Gracie",
+    "Blade"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/08-junker-queen.md:11"
+  },
+  "Commanding Shout": {
+   "bracket": "(10s after it ends, lasts 4s)",
+   "aliases": [
+    "Shout"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/08-junker-queen.md:12"
+  },
+  "Carnage": {
+   "bracket": "(9s, shorter per enemy hit)",
+   "aliases": [
+    "axe"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/08-junker-queen.md:13"
+  },
+  "Rampage": {
+   "bracket": "(wound lasts 4.5s)",
+   "aliases": [],
+   "ambiguous": true,
+   "source": "source/heroes/08-junker-queen.md:14"
+  }
+ },
+ "Mauga": {
+  "Overrun": {
+   "bracket": "(6s after it ends, lasts up to 2s)",
+   "aliases": [
+    "stomp"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/10-mauga.md:17 + https://overwatch.fandom.com/api.php?action=parse&page=Mauga&prop=wikitext (starts when ability ends)"
+  },
+  "Cardiac Overdrive": {
+   "bracket": "(12s after it ends, lasts 3s)",
+   "aliases": [
+    "Overdrive",
+    "Cardiac"
+   ],
+   "ambiguous": false,
+   "source": "source/heroes/10-mauga.md:18 + https://overwatch.fandom.com/api.php?action=parse&page=Mauga&prop=wikitext (starts when ability ends) — NOTE: overwatch-coach skill example says '12s from use'; wiki kit says cooldown starts when it ends"
+  },
+  "Cage Fight": {
+   "bracket": "(lasts 8s)",
+   "aliases": [
+    "Cage"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/10-mauga.md:19"
+  }
+ },
+ "Orisa": {
+  "Energy Javelin": {
+   "bracket": "(7s)",
+   "aliases": [
+    "Javelin"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/03-orisa.md:10"
+  },
+  "Fortify": {
+   "bracket": "(15.5s from use, lasts 4s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/heroes/03-orisa.md:12"
+  },
+  "Javelin Spin": {
+   "bracket": "(8s after it ends, lasts up to 1.75s)",
+   "aliases": [
+    "Spin"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/03-orisa.md:11"
+  },
+  "Terra Surge": {
+   "bracket": "(lasts up to 4s)",
+   "aliases": [
+    "Surge"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/03-orisa.md:13"
+  }
+ },
+ "Ramattra": {
+  "Void Barrier": {
+   "bracket": "(12s from use, lasts 4s)",
+   "aliases": [
+    "barrier"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/07-ramattra.md:11"
+  },
+  "Ravenous Vortex": {
+   "bracket": "(11s, lasts 3s)",
+   "aliases": [
+    "Vortex"
+   ],
+   "ambiguous": false,
+   "source": "source/heroes/07-ramattra.md:15"
+  },
+  "Nemesis Form": {
+   "bracket": "(8s after the form ends, lasts 8s)",
+   "aliases": [
+    "Nemesis"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/07-ramattra.md:14 (8s after it ends) + https://overwatch.fandom.com/api.php?action=parse&page=Ramattra&prop=wikitext (duration = 8 seconds)"
+  },
+  "Block": {
+   "bracket": "(0.5s after you release it)",
+   "aliases": [
+    "block"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/07-ramattra.md:13"
+  },
+  "Annihilation": {
+   "bracket": "(lasts up to 20s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/heroes/07-ramattra.md:16"
+  }
+ },
+ "Reinhardt": {
+  "Barrier Field": {
+   "bracket": "(meter, 5s to start recharging if broken)",
+   "aliases": [
+    "shield",
+    "barrier"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/01-reinhardt.md:11 + https://overwatch.fandom.com/api.php?action=parse&page=Reinhardt&prop=wikitext (5s if destroyed)"
+  },
+  "Charge": {
+   "bracket": "(7s, lasts up to 3s)",
+   "aliases": [
+    "pin"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/01-reinhardt.md:12"
+  },
+  "Fire Strike": {
+   "bracket": "(6s per charge, 2 charges)",
+   "aliases": [
+    "Firestrike"
+   ],
+   "ambiguous": false,
+   "source": "source/heroes/01-reinhardt.md:13"
+  },
+  "Earthshatter": {
+   "bracket": "(knockdown lasts 3s)",
+   "aliases": [
+    "Shatter"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/01-reinhardt.md:14"
+  }
+ },
+ "Roadhog": {
+  "Chain Hook": {
+   "bracket": "(6s after the hook ends)",
+   "aliases": [
+    "hook"
+   ],
+   "ambiguous": true,
+   "source": "source/patch_notes/README.md"
+  },
+  "Take a Breather": {
+   "bracket": "(meter, lasts up to 2s)",
+   "aliases": [
+    "Breather"
+   ],
+   "ambiguous": false,
+   "source": "source/patch_notes/README.md"
+  },
+  "Whole Hog": {
+   "bracket": "(lasts 7.5s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/heroes/09-roadhog.md:17"
+  },
+  "Trash Compactor": {
+   "bracket": "(10s, lasts 2s)",
+   "aliases": [
+    "Compactor"
+   ],
+   "ambiguous": false,
+   "source": "source/patch_notes/README.md"
+  }
+ },
+ "Sigma": {
+  "Experimental Barrier": {
+   "bracket": "(meter, 5s to come back if broken)",
+   "aliases": [
+    "barrier",
+    "shield"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/02-sigma.md:11 + https://overwatch.fandom.com/api.php?action=parse&page=Sigma&prop=wikitext (1s if recalled, 5s if destroyed)"
+  },
+  "Kinetic Grasp": {
+   "bracket": "(12s, lasts 2s)",
+   "aliases": [
+    "Grasp"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/02-sigma.md:12"
+  },
+  "Accretion": {
+   "bracket": "(10s)",
+   "aliases": [
+    "rock",
+    "Rock"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/02-sigma.md:13"
+  },
+  "Gravitic Flux": {
+   "bracket": "(lift lasts 2.5s)",
+   "aliases": [
+    "Flux"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/02-sigma.md:14"
+  }
+ },
+ "Winston": {
+  "Jump Pack": {
+   "bracket": "(5s from use)",
+   "aliases": [
+    "jump",
+    "leap"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/05-winston.md:11 + https://overwatch.fandom.com/api.php?action=parse&page=Winston&prop=wikitext (starts immediately after activation)"
+  },
+  "Barrier Projector": {
+   "bracket": "(10s from use, lasts 7s)",
+   "aliases": [
+    "bubble",
+    "dome",
+    "barrier"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/05-winston.md:12 + https://overwatch.fandom.com/api.php?action=parse&page=Winston&prop=wikitext (starts after activation)"
+  },
+  "Primal Rage": {
+   "bracket": "(lasts 10s)",
+   "aliases": [
+    "Rage"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/05-winston.md:13"
+  }
+ },
+ "Wrecking Ball": {
+  "Grappling Claw": {
+   "bracket": "(5s after the fireball ends, lasts up to 8s)",
+   "aliases": [
+    "grapple",
+    "Grapple",
+    "Claw"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/12-wrecking-ball.md:11"
+  },
+  "Roll": {
+   "bracket": null,
+   "aliases": [
+    "ball form"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/12-wrecking-ball.md:12 (counters.md's '5s, lasts 0.4s' is wrong: 0.4s is the cast)"
+  },
+  "Adaptive Shield": {
+   "bracket": "(15s, lasts 7s)",
+   "aliases": [
+    "Adaptive",
+    "shields"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/12-wrecking-ball.md:13"
+  },
+  "Piledriver": {
+   "bracket": "(8s)",
+   "aliases": [
+    "slam",
+    "Slam"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/12-wrecking-ball.md:14"
+  },
+  "Minefield": {
+   "bracket": "(mines last 16s)",
+   "aliases": [
+    "mines"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/12-wrecking-ball.md:15"
+  }
+ },
+ "Zarya": {
+  "Particle Barrier": {
+   "bracket": "(12s from use, lasts 2.25s, 2 shared charges)",
+   "aliases": [
+    "bubble",
+    "self-bubble"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/04-zarya.md:12 + https://overwatch.fandom.com/api.php?action=parse&page=Zarya&prop=wikitext (cooldown begins on use)"
+  },
+  "Projected Barrier": {
+   "bracket": "(9s from use, lasts 2.25s, 2 shared charges)",
+   "aliases": [
+    "bubble",
+    "ally bubble"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/04-zarya.md:13 + https://overwatch.fandom.com/api.php?action=parse&page=Zarya&prop=wikitext (cooldown begins on use)"
+  },
+  "Graviton Surge": {
+   "bracket": "(lasts 4s)",
+   "aliases": [
+    "Grav",
+    "Graviton"
+   ],
+   "ambiguous": true,
+   "source": "source/heroes/04-zarya.md:17"
+  }
+ },
+ "Anran": {
+  "Inferno Rush": {
+   "bracket": "(8s per charge from use, lasts 1.3s, 2 charges)",
+   "aliases": [
+    "Rush"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/anran.md:16"
+  },
+  "Dancing Blaze": {
+   "bracket": "(8s, lasts 0.8s)",
+   "aliases": [
+    "Blaze"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/anran.md:17"
+  },
+  "Vermillion Ascent": {
+   "bracket": null,
+   "aliases": [
+    "Ascent"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/anran.md:18",
+   "note": "ult; instant leap"
+  },
+  "Vermillion Revival": {
+   "bracket": "(lasts 2.5s)",
+   "aliases": [
+    "Revival"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/anran.md:19",
+   "note": "ult form cast while dead"
+  }
+ },
+ "Ashe": {
+  "Coach Gun": {
+   "bracket": "(10s)",
+   "aliases": [
+    "Coach"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/ashe.md:12"
+  },
+  "Dynamite": {
+   "bracket": "(12s)",
+   "aliases": [
+    "Dyna"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/ashe.md:13"
+  },
+  "B.O.B.": {
+   "bracket": "(charges up to 4s, then lasts 10s)",
+   "aliases": [
+    "BOB",
+    "Bob"
+   ],
+   "ambiguous": false,
+   "source": "source/dps/ashe.md:14",
+   "note": "ult"
+  }
+ },
+ "Bastion": {
+  "Reconfigure": {
+   "bracket": "(12s, Assault lasts 5s)",
+   "aliases": [
+    "Assault",
+    "Assault form",
+    "Configuration: Assault"
+   ],
+   "ambiguous": true,
+   "source": "source/patch_notes/README.md"
+  },
+  "A-36 Tactical Grenade": {
+   "bracket": "(8s)",
+   "aliases": [
+    "Tactical Grenade",
+    "Grenade",
+    "nade"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/bastion.md:12"
+  },
+  "Configuration: Artillery": {
+   "bracket": "(lasts up to 8s)",
+   "aliases": [
+    "Artillery"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/bastion.md:13",
+   "note": "ult"
+  }
+ },
+ "Cassidy": {
+  "Combat Roll": {
+   "bracket": "(5s)",
+   "aliases": [
+    "Roll"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/cassidy.md:11"
+  },
+  "Flashbang": {
+   "bracket": "(12s, lasts 1.2s)",
+   "aliases": [
+    "Flash"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/cassidy.md:12"
+  },
+  "Silver Bullet": {
+   "bracket": "(8s)",
+   "aliases": [],
+   "ambiguous": true,
+   "source": "source/dps/cassidy.md:21",
+   "note": "major perk; Combat Roll and Deadeye reset it"
+  },
+  "Deadeye": {
+   "bracket": "(lasts up to 7s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/dps/cassidy.md:13",
+   "note": "ult"
+  }
+ },
+ "Echo": {
+  "Sticky Bombs": {
+   "bracket": "(6s)",
+   "aliases": [
+    "Stickies",
+    "Sticky"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/echo.md:14"
+  },
+  "Flight": {
+   "bracket": "(6s after it ends, lasts up to 3s)",
+   "aliases": [],
+   "ambiguous": true,
+   "source": "source/dps/echo.md:15; echo.md:152"
+  },
+  "Focusing Beam": {
+   "bracket": "(8s after it ends, lasts up to 2s)",
+   "aliases": [
+    "Beam"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/echo.md:17; echo.md:97"
+  },
+  "Duplicate": {
+   "bracket": "(lasts 15s)",
+   "aliases": [
+    "Dupe"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/echo.md:18",
+   "note": "ult"
+  }
+ },
+ "Emre": {
+  "Siphon Blaster": {
+   "bracket": "(11s after it ends, lasts up to 5s)",
+   "aliases": [
+    "Siphon"
+   ],
+   "ambiguous": false,
+   "source": "source/dps/emre.md:13"
+  },
+  "Cyber Frag": {
+   "bracket": "(9s per charge, 2 charges)",
+   "aliases": [
+    "Frag"
+   ],
+   "ambiguous": true,
+   "source": "source/patch_notes/README.md"
+  },
+  "Override Protocol": {
+   "bracket": "(lasts 8.8s)",
+   "aliases": [
+    "Override"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/emre.md:15",
+   "note": "ult"
+  }
+ },
+ "Freja": {
+  "Quick Dash": {
+   "bracket": "(4.5s per charge, 2 charges)",
+   "aliases": [
+    "Dash"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/freja.md:13"
+  },
+  "Updraft": {
+   "bracket": "(10s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/dps/freja.md:14"
+  },
+  "Bola Shot": {
+   "bracket": null,
+   "aliases": [
+    "Bola"
+   ],
+   "ambiguous": false,
+   "source": "source/dps/freja.md:15",
+   "note": "ult; instant projectile"
+  }
+ },
+ "Genji": {
+  "Swift Strike": {
+   "bracket": "(8s)",
+   "aliases": [
+    "Dash"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/genji.md:14",
+   "note": "resets on any elimination credit"
+  },
+  "Deflect": {
+   "bracket": "(8s, lasts up to 2s)",
+   "aliases": [],
+   "ambiguous": true,
+   "source": "source/dps/genji.md:15"
+  },
+  "Dragonblade": {
+   "bracket": "(lasts 6s)",
+   "aliases": [
+    "Blade"
+   ],
+   "ambiguous": true,
+   "source": "wiki:Genji ability box (6s); April 2026 8s was Underwatch arcade, not live 5v5",
+   "note": "Base live 5v5 duration; the 8s value belongs to Co-op/April Fools arcade."
+  }
+ },
+ "Hanzo": {
+  "Storm Arrows": {
+   "bracket": "(8s after it ends, lasts up to 5s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/dps/hanzo.md:12"
+  },
+  "Sonic Arrow": {
+   "bracket": "(12s from firing, lasts 6s)",
+   "aliases": [
+    "Sonic"
+   ],
+   "ambiguous": false,
+   "source": "source/dps/hanzo.md:13"
+  },
+  "Lunge": {
+   "bracket": "(4s)",
+   "aliases": [],
+   "ambiguous": true,
+   "source": "source/dps/hanzo.md:14"
+  },
+  "Dragonstrike": {
+   "bracket": "(lasts about 2.6s)",
+   "aliases": [
+    "Dragons"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/hanzo.md:16",
+   "note": "ult"
+  }
+ },
+ "Junkrat": {
+  "Concussion Mine": {
+   "bracket": "(7s per charge, 2 charges)",
+   "aliases": [
+    "Mine"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/junkrat.md:10"
+  },
+  "Steel Trap": {
+   "bracket": "(10s)",
+   "aliases": [
+    "Trap"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/junkrat.md:11"
+  },
+  "RIP-Tire": {
+   "bracket": "(lasts up to 10s)",
+   "aliases": [
+    "Tire"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/junkrat.md:12",
+   "note": "ult"
+  }
+ },
+ "Mei": {
+  "Cryo-Freeze": {
+   "bracket": "(12s after it ends, lasts up to 4s)",
+   "aliases": [
+    "Cryo"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/mei.md:14"
+  },
+  "Ice Wall": {
+   "bracket": "(12s from use, lasts 5s)",
+   "aliases": [
+    "Wall"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/mei.md:15"
+  },
+  "Blizzard": {
+   "bracket": "(lasts 4.25s)",
+   "aliases": [],
+   "ambiguous": true,
+   "source": "source/dps/mei.md:16",
+   "note": "ult"
+  }
+ },
+ "Pharah": {
+  "Jet Dash": {
+   "bracket": "(9s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/dps/pharah.md:12"
+  },
+  "Jump Jet": {
+   "bracket": "(14s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/dps/pharah.md:13"
+  },
+  "Concussive Blast": {
+   "bracket": "(8s)",
+   "aliases": [
+    "Concussive",
+    "Boop"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/pharah.md:14"
+  },
+  "Barrage": {
+   "bracket": "(lasts 2.5s)",
+   "aliases": [],
+   "ambiguous": true,
+   "source": "source/dps/pharah.md:15",
+   "note": "ult"
+  }
+ },
+ "Reaper": {
+  "Dire Triggers": {
+   "bracket": "(6s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/dps/reaper.md:15"
+  },
+  "Wraith Form": {
+   "bracket": "(8s, lasts up to 3s)",
+   "aliases": [
+    "Wraith"
+   ],
+   "ambiguous": false,
+   "source": "source/dps/reaper.md:16"
+  },
+  "Shadow Step": {
+   "bracket": "(10s after the teleport)",
+   "aliases": [
+    "Teleport",
+    "TP"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/reaper.md:17; https://overwatch.fandom.com/api.php?action=parse&page=Reaper&prop=wikitext"
+  },
+  "Death Blossom": {
+   "bracket": "(lasts 3s)",
+   "aliases": [
+    "Blossom"
+   ],
+   "ambiguous": false,
+   "source": "source/dps/reaper.md:18",
+   "note": "ult"
+  }
+ },
+ "Shion": {
+  "Execution": {
+   "bracket": "(5s)",
+   "aliases": [],
+   "ambiguous": true,
+   "source": "source/dps/shion.md:10"
+  },
+  "Evade": {
+   "bracket": "(6s)",
+   "aliases": [],
+   "ambiguous": true,
+   "source": "source/dps/shion.md:11"
+  },
+  "Joyride": {
+   "bracket": "(15s after you dismount, lasts up to 4s)",
+   "aliases": [
+    "Bike"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/shion.md:12"
+  },
+  "Satsuriku Spree": {
+   "bracket": "(lasts up to 6s)",
+   "aliases": [
+    "Spree"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/shion.md:13",
+   "note": "ult"
+  }
+ },
+ "Sierra": {
+  "Tracking Shot": {
+   "bracket": "(10s, lasts 3s)",
+   "aliases": [
+    "Tracking",
+    "Dart"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/sierra.md:17"
+  },
+  "Tremor Charge": {
+   "bracket": "(7s)",
+   "aliases": [
+    "Tremor"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/sierra.md:18",
+   "note": "counters.md's 'lasts up to 3s' has no chapter backing; dropped"
+  },
+  "Anchor Drone": {
+   "bracket": "(11s from deploy, lasts 9s, 2 grapple charges)",
+   "aliases": [
+    "Drone",
+    "Grapple"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/sierra.md:19"
+  },
+  "Trailblazer": {
+   "bracket": null,
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/dps/sierra.md:20",
+   "note": "ult; instant bombing run"
+  }
+ },
+ "Sojourn": {
+  "Power Slide": {
+   "bracket": "(7s, lasts 1s)",
+   "aliases": [
+    "Slide"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/sojourn.md:12"
+  },
+  "Disruptor Shot": {
+   "bracket": "(15s, lasts 3.5s)",
+   "aliases": [
+    "Disruptor",
+    "Orb"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/sojourn.md:13"
+  },
+  "Overclock": {
+   "bracket": "(lasts 8s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/dps/sojourn.md:14",
+   "note": "ult"
+  }
+ },
+ "Soldier: 76": {
+  "Helix Rockets": {
+   "bracket": "(6s)",
+   "aliases": [
+    "Helix",
+    "Helix Rocket"
+   ],
+   "ambiguous": false,
+   "source": "source/dps/soldier76.md:15"
+  },
+  "Biotic Field": {
+   "bracket": "(15s, lasts 5s)",
+   "aliases": [
+    "Field"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/soldier76.md:17"
+  },
+  "Stim Pack": {
+   "bracket": "(10s after it ends, lasts 5s)",
+   "aliases": [
+    "Stim"
+   ],
+   "ambiguous": false,
+   "source": "source/dps/soldier76.md:28",
+   "note": "major perk replacing Biotic Field"
+  },
+  "Tactical Visor": {
+   "bracket": "(lasts 6s)",
+   "aliases": [
+    "Visor"
+   ],
+   "ambiguous": false,
+   "source": "source/dps/soldier76.md:18",
+   "note": "ult"
+  }
+ },
+ "Sombra": {
+  "Translocator": {
+   "bracket": "(7.5s, stealth lasts 6.5s)",
+   "aliases": [
+    "Transloc",
+    "TP"
+   ],
+   "ambiguous": true,
+   "source": "source/patch_notes/README.md + weirdgloop Sombra page"
+  },
+  "EMP": {
+   "bracket": null,
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/support/sombra.md:21",
+   "note": "ult; instant"
+  },
+  "Hotfix": {
+   "bracket": "(8s per charge, 2 charges)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/patch_notes/README.md"
+  },
+  "Cyberspace": {
+   "bracket": "(12s, zone lasts 3s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "weirdgloop Sombra ability box (12s); patch notes zone 3s"
+  }
+ },
+ "Symmetra": {
+  "Sentry Turret": {
+   "bracket": "(10s per charge, 3 charges)",
+   "aliases": [
+    "Turret",
+    "Turrets",
+    "Sentry Turrets"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/symmetra.md:19"
+  },
+  "Teleporter": {
+   "bracket": "(12s, lasts 10s)",
+   "aliases": [
+    "TP"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/symmetra.md:20"
+  },
+  "Photon Barrier": {
+   "bracket": "(lasts 12s)",
+   "aliases": [
+    "Barrier"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/symmetra.md:21",
+   "note": "ult"
+  }
+ },
+ "Torbjörn": {
+  "Deploy Turret": {
+   "bracket": "(5s, 12s if it dies in combat)",
+   "aliases": [
+    "Turret"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/torbjorn.md:37"
+  },
+  "Overload": {
+   "bracket": "(10s, lasts 6s)",
+   "aliases": [],
+   "ambiguous": true,
+   "source": "source/dps/torbjorn.md:38"
+  },
+  "Molten Core": {
+   "bracket": "(lasts up to 5.5s)",
+   "aliases": [
+    "Molten"
+   ],
+   "ambiguous": false,
+   "source": "source/dps/torbjorn.md:39",
+   "note": "ult"
+  }
+ },
+ "Tracer": {
+  "Blink": {
+   "bracket": "(3s per charge, 3 charges)",
+   "aliases": [],
+   "ambiguous": true,
+   "source": "source/dps/tracer.md:13"
+  },
+  "Recall": {
+   "bracket": "(12s)",
+   "aliases": [],
+   "ambiguous": true,
+   "source": "source/dps/tracer.md:14"
+  },
+  "Pulse Bomb": {
+   "bracket": null,
+   "aliases": [
+    "Bomb",
+    "Pulse"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/tracer.md:15",
+   "note": "ult; instant"
+  }
+ },
+ "Vendetta": {
+  "Warding Stance": {
+   "bracket": "(0.5s)",
+   "aliases": [
+    "Block"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/vendetta.md:16",
+   "note": "runs on energy, not a real cooldown"
+  },
+  "Whirlwind Dash": {
+   "bracket": "(10s)",
+   "aliases": [
+    "Whirlwind",
+    "Dash"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/vendetta.md:19"
+  },
+  "Soaring Slice": {
+   "bracket": "(7s)",
+   "aliases": [
+    "Slice"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/vendetta.md:20"
+  },
+  "Sundering Blade": {
+   "bracket": "(charges up to 4s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/dps/vendetta.md:21",
+   "note": "ult"
+  }
+ },
+ "Venture": {
+  "Drill Dash": {
+   "bracket": "(8s from use)",
+   "aliases": [
+    "Drill"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/venture.md:11"
+  },
+  "Burrow": {
+   "bracket": "(8s after the cast finishes, lasts 4s)",
+   "aliases": [],
+   "ambiguous": true,
+   "source": "source/dps/venture.md:12"
+  },
+  "Clobber": {
+   "bracket": "(1.2s)",
+   "aliases": [],
+   "ambiguous": true,
+   "source": "source/dps/venture.md:10"
+  },
+  "Smart Extender": {
+   "bracket": "(12s after it ends, lasts 4s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/dps/venture.md:24",
+   "note": "major perk"
+  },
+  "Tectonic Shock": {
+   "bracket": "(lasts 7s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/dps/venture.md:13",
+   "note": "ult"
+  }
+ },
+ "Widowmaker": {
+  "Grappling Hook": {
+   "bracket": "(10s)",
+   "aliases": [
+    "Grapple",
+    "Hook"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/widowmaker.md:14",
+   "note": "no cooldown if it hits nothing"
+  },
+  "Venom Mine": {
+   "bracket": "(15s)",
+   "aliases": [
+    "Mine"
+   ],
+   "ambiguous": true,
+   "source": "source/dps/widowmaker.md:15"
+  },
+  "Infra-Sight": {
+   "bracket": "(lasts 15s)",
+   "aliases": [
+    "Infra"
+   ],
+   "ambiguous": false,
+   "source": "source/dps/widowmaker.md:16",
+   "note": "ult"
+  }
+ },
+ "Ana": {
+  "Sleep Dart": {
+   "bracket": "(14s, lasts up to 5s, 3.5s on tanks)",
+   "aliases": [
+    "Sleep",
+    "Dart"
+   ],
+   "ambiguous": true,
+   "source": "source/support/ana.md:13"
+  },
+  "Biotic Grenade": {
+   "bracket": "(12s, lasts 3s)",
+   "aliases": [
+    "Nade",
+    "Grenade",
+    "anti-nade"
+   ],
+   "ambiguous": true,
+   "source": "source/support/ana.md:14"
+  },
+  "Nano Boost": {
+   "bracket": "(lasts 8s)",
+   "aliases": [
+    "Nano"
+   ],
+   "ambiguous": false,
+   "source": "source/support/ana.md:15"
+  }
+ },
+ "Baptiste": {
+  "Regenerative Burst": {
+   "bracket": "(12s, lasts 4s)",
+   "aliases": [
+    "Regen Burst",
+    "Regen"
+   ],
+   "ambiguous": true,
+   "source": "source/support/baptiste.md:11"
+  },
+  "Immortality Field": {
+   "bracket": "(20s, lasts 5s)",
+   "aliases": [
+    "Lamp",
+    "Immortality"
+   ],
+   "ambiguous": true,
+   "source": "source/support/baptiste.md:12"
+  },
+  "Amplification Matrix": {
+   "bracket": "(lasts 10s)",
+   "aliases": [
+    "Amp Matrix",
+    "Window",
+    "Matrix"
+   ],
+   "ambiguous": true,
+   "source": "source/support/baptiste.md:14"
+  },
+  "Rocket Boots": {
+   "bracket": "(6s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/support/baptiste.md:25",
+   "perk": true
+  }
+ },
+ "Brigitte": {
+  "Repair Pack": {
+   "bracket": "(5s per charge, 3 charges)",
+   "aliases": [
+    "Pack",
+    "Packs",
+    "Repair Packs"
+   ],
+   "ambiguous": true,
+   "source": "source/support/brigitte.md:16"
+  },
+  "Whip Shot": {
+   "bracket": "(4s)",
+   "aliases": [
+    "Whip"
+   ],
+   "ambiguous": true,
+   "source": "source/support/brigitte.md:17"
+  },
+  "Shield Bash": {
+   "bracket": "(5s)",
+   "aliases": [
+    "Bash"
+   ],
+   "ambiguous": true,
+   "source": "source/support/brigitte.md:19"
+  },
+  "Barrier Shield": {
+   "bracket": "(5s, only if destroyed)",
+   "aliases": [
+    "Shield"
+   ],
+   "ambiguous": true,
+   "source": "source/support/brigitte.md:18"
+  },
+  "Rally": {
+   "bracket": "(lasts 10s)",
+   "aliases": [
+    "Rally"
+   ],
+   "ambiguous": true,
+   "source": "source/support/brigitte.md:20"
+  }
+ },
+ "Illari": {
+  "Healing Pylon": {
+   "bracket": "(7s on recall, 14s if destroyed)",
+   "aliases": [
+    "Pylon"
+   ],
+   "ambiguous": false,
+   "source": "source/support/illari.md:14 ; https://overwatch.fandom.com/api.php?action=parse&page=Illari&prop=wikitext",
+   "note": "Cooldown starts on activation (7s); 14s timed from destruction if destroyed within 3s of taking damage."
+  },
+  "Outburst": {
+   "bracket": "(8s)",
+   "aliases": [],
+   "ambiguous": true,
+   "source": "source/support/illari.md:15"
+  },
+  "Captive Sun": {
+   "bracket": "(lasts 5.2s)",
+   "aliases": [
+    "Sun"
+   ],
+   "ambiguous": true,
+   "source": "source/support/illari.md:16"
+  },
+  "Solar Flare": {
+   "bracket": "(10s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/support/illari.md:22",
+   "perk": true
+  }
+ },
+ "Jetpack Cat": {
+  "Frenetic Flight": {
+   "bracket": null,
+   "aliases": [
+    "Flight"
+   ],
+   "ambiguous": true,
+   "source": "source/support/jetpackcat.md:14",
+   "note": "Fuel resource, ~4s full recharge; not a timer."
+  },
+  "Lifeline": {
+   "bracket": "(2s)",
+   "aliases": [
+    "Tether"
+   ],
+   "ambiguous": true,
+   "source": "source/support/jetpackcat.md:15"
+  },
+  "Purr": {
+   "bracket": "(12s from use, lasts 4s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/support/jetpackcat.md:16",
+   "note": "\"from use\" kept from counters.md canon; chapter/wiki silent on start point."
+  },
+  "Catnapper": {
+   "bracket": "(lasts up to 4s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/support/jetpackcat.md:17"
+  },
+  "Claws Out": {
+   "bracket": "(6s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/support/jetpackcat.md:25",
+   "perk": true
+  }
+ },
+ "Juno": {
+  "Pulsar Torpedoes": {
+   "bracket": "(10s from firing, channel up to 4s)",
+   "aliases": [
+    "Torpedoes",
+    "Torpedo",
+    "Torps"
+   ],
+   "ambiguous": false,
+   "source": "source/support/juno.md:12 ; https://overwatch.fandom.com/api.php?action=parse&page=Juno&prop=wikitext",
+   "note": "Wiki: cooldown starts when projectiles are fired; 2s if ended with no lock."
+  },
+  "Glide Boost": {
+   "bracket": "(6s after the glide ends, lasts 4s)",
+   "aliases": [
+    "Glide"
+   ],
+   "ambiguous": true,
+   "source": "source/support/juno.md:13 ; https://overwatch.fandom.com/api.php?action=parse&page=Juno&prop=wikitext"
+  },
+  "Hyper Ring": {
+   "bracket": "(14s from cast, ring lasts 6s)",
+   "aliases": [
+    "Ring"
+   ],
+   "ambiguous": true,
+   "source": "source/support/juno.md:14 ; https://overwatch.fandom.com/api.php?action=parse&page=Juno&prop=wikitext"
+  },
+  "Orbital Ray": {
+   "bracket": "(lasts 8s)",
+   "aliases": [
+    "Ray"
+   ],
+   "ambiguous": true,
+   "source": "source/support/juno.md:15"
+  }
+ },
+ "Kiriko": {
+  "Swift Step": {
+   "bracket": "(7s)",
+   "aliases": [
+    "TP",
+    "Teleport",
+    "Step"
+   ],
+   "ambiguous": true,
+   "source": "source/support/kiriko.md:13"
+  },
+  "Protection Suzu": {
+   "bracket": "(14s, lasts 0.5s)",
+   "aliases": [
+    "Suzu",
+    "Cleanse"
+   ],
+   "ambiguous": false,
+   "source": "source/support/kiriko.md:14"
+  },
+  "Kitsune Rush": {
+   "bracket": "(lasts 8s)",
+   "aliases": [
+    "Kitsune",
+    "Fox",
+    "Rush"
+   ],
+   "ambiguous": true,
+   "source": "source/support/kiriko.md:15"
+  }
+ },
+ "Lifeweaver": {
+  "Petal Platform": {
+   "bracket": "(12s from throw, lasts 12s raised)",
+   "aliases": [
+    "Petal",
+    "Platform"
+   ],
+   "ambiguous": true,
+   "source": "source/support/lifeweaver.md:18 ; https://overwatch.fandom.com/api.php?action=parse&page=Lifeweaver&prop=wikitext"
+  },
+  "Rejuvenating Dash": {
+   "bracket": "(5s, lasts 0.3s)",
+   "aliases": [
+    "Dash"
+   ],
+   "ambiguous": true,
+   "source": "source/support/lifeweaver.md:19"
+  },
+  "Life Grip": {
+   "bracket": "(18s)",
+   "aliases": [
+    "Grip",
+    "Pull"
+   ],
+   "ambiguous": true,
+   "source": "source/support/lifeweaver.md:20"
+  },
+  "Tree of Life": {
+   "bracket": "(lasts 15s)",
+   "aliases": [
+    "Tree"
+   ],
+   "ambiguous": true,
+   "source": "source/support/lifeweaver.md:21"
+  },
+  "Sow the Seed": {
+   "bracket": "(11s)",
+   "aliases": [
+    "Seed"
+   ],
+   "ambiguous": true,
+   "source": "source/support/lifeweaver.md:31",
+   "perk": true
+  }
+ },
+ "Lúcio": {
+  "Soundwave": {
+   "bracket": "(5s)",
+   "aliases": [
+    "Boop"
+   ],
+   "ambiguous": true,
+   "source": "source/support/lucio.md:12"
+  },
+  "Amp It Up": {
+   "bracket": "(12s after it ends, lasts 3s)",
+   "aliases": [
+    "Amp"
+   ],
+   "ambiguous": true,
+   "source": "source/support/lucio.md:14 ; https://overwatch.fandom.com/api.php?action=parse&page=Lúcio&prop=wikitext"
+  },
+  "Sound Barrier": {
+   "bracket": "(lasts 6s)",
+   "aliases": [
+    "Beat"
+   ],
+   "ambiguous": true,
+   "source": "source/patch_notes/README.md"
+  }
+ },
+ "Mercy": {
+  "Guardian Angel": {
+   "bracket": "(1.5s after the flight ends)",
+   "aliases": [
+    "GA"
+   ],
+   "ambiguous": true,
+   "source": "source/support/mercy.md:13 ; https://overwatch.fandom.com/api.php?action=parse&page=Mercy&prop=wikitext"
+  },
+  "Resurrect": {
+   "bracket": "(30s)",
+   "aliases": [
+    "Rez",
+    "Res"
+   ],
+   "ambiguous": false,
+   "source": "source/support/mercy.md:14",
+   "note": "Interrupted cast still starts the cooldown."
+  },
+  "Flash Heal": {
+   "bracket": "(12s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "source/support/mercy.md:12"
+  },
+  "Valkyrie": {
+   "bracket": "(lasts 15s)",
+   "aliases": [
+    "Valk"
+   ],
+   "ambiguous": false,
+   "source": "source/support/mercy.md:16"
+  }
+ },
+ "Mizuki": {
+  "Healing Kasa": {
+   "bracket": "(6s from throw, 2 charges)",
+   "aliases": [
+    "Kasa",
+    "Hat"
+   ],
+   "ambiguous": true,
+   "source": "source/support/mizuki.md:14 ; https://overwatch.fandom.com/api.php?action=parse&page=Mizuki&prop=wikitext"
+  },
+  "Katashiro Return": {
+   "bracket": "(12s from use, lasts 5.5s)",
+   "aliases": [
+    "Katashiro",
+    "Doll"
+   ],
+   "ambiguous": false,
+   "source": "source/support/mizuki.md:15 ; https://overwatch.fandom.com/api.php?action=parse&page=Mizuki&prop=wikitext"
+  },
+  "Binding Chain": {
+   "bracket": "(12s, lasts 1.6s, 1.2s on tanks)",
+   "aliases": [
+    "Chain"
+   ],
+   "ambiguous": true,
+   "source": "source/support/mizuki.md:16"
+  },
+  "Kekkai Sanctuary": {
+   "bracket": "(lasts 6s)",
+   "aliases": [
+    "Kekkai",
+    "Sanctuary"
+   ],
+   "ambiguous": false,
+   "source": "source/support/mizuki.md:17"
+  }
+ },
+ "Moira": {
+  "Fade": {
+   "bracket": "(6s, lasts 0.75s)",
+   "aliases": [
+    "Fade"
+   ],
+   "ambiguous": true,
+   "source": "source/support/moira.md:14"
+  },
+  "Biotic Orb": {
+   "bracket": "(8s, lasts 7s)",
+   "aliases": [
+    "Orb",
+    "Damage Orb",
+    "Heal Orb"
+   ],
+   "ambiguous": true,
+   "source": "source/support/moira.md:13"
+  },
+  "Coalescence": {
+   "bracket": "(lasts 8s)",
+   "aliases": [
+    "Coal"
+   ],
+   "ambiguous": false,
+   "source": "source/support/moira.md:15"
+  }
+ },
+ "Wuyang": {
+  "Rushing Torrent": {
+   "bracket": "(8s after it ends, lasts 3.5s)",
+   "aliases": [
+    "Torrent"
+   ],
+   "ambiguous": false,
+   "source": "source/support/wuyang.md:14 ; source/support/wuyang.md:92",
+   "note": "Start point from wuyang.md:92 (\"canceling starts the 8s cooldown sooner\") plus counters.md canon."
+  },
+  "Guardian Wave": {
+   "bracket": "(14s)",
+   "aliases": [
+    "Wave"
+   ],
+   "ambiguous": true,
+   "source": "source/support/wuyang.md:15"
+  },
+  "Tidal Blast": {
+   "bracket": "(lasts 3.5s, then explodes)",
+   "aliases": [
+    "Tidal"
+   ],
+   "ambiguous": false,
+   "source": "source/support/wuyang.md:16"
+  }
+ },
+ "Zenyatta": {
+  "Orb of Harmony": {
+   "bracket": null,
+   "aliases": [
+    "Harmony",
+    "Harmony Orb"
+   ],
+   "ambiguous": false,
+   "source": "source/support/zenyatta.md:14",
+   "note": "No cooldown; falls off 3s out of LOS."
+  },
+  "Orb of Discord": {
+   "bracket": null,
+   "aliases": [
+    "Discord",
+    "Discord Orb"
+   ],
+   "ambiguous": false,
+   "source": "source/support/zenyatta.md:15",
+   "note": "Not a cooldown: per-target 6s lockout after the orb drops (counters.md canon: \"6s after it drops\"). +30% in 5v5."
+  },
+  "Transcendence": {
+   "bracket": "(lasts 6s)",
+   "aliases": [
+    "Trans"
+   ],
+   "ambiguous": true,
+   "source": "source/support/zenyatta.md:17"
+  }
+ },
+ "Doctrine": {
+  "Infuse": {
+   "bracket": "(8s per charge, 2 charges)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "weirdgloop/fandom Doctrine ability box"
+  },
+  "Shrouded Momentum": {
+   "bracket": "(8s, lasts 1.8s)",
+   "aliases": [
+    "Momentum"
+   ],
+   "ambiguous": false,
+   "source": "source/patch_notes/README.md (7->8s) + wiki 1.8s"
+  },
+  "Invigorating Drones": {
+   "bracket": "(14s, lasts 6s)",
+   "aliases": [
+    "Drones"
+   ],
+   "ambiguous": false,
+   "source": "fandom Doctrine ability box 14s, 6s"
+  },
+  "Deliverance": {
+   "bracket": "(swarm lasts 6s)",
+   "aliases": [],
+   "ambiguous": false,
+   "source": "wiki 6s projectile; patch notes debuff 6s"
+  }
+ }
+}

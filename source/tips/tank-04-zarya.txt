@@ -1,0 +1,57 @@
+Zarya: Personal-barrier brawler whose space control is threat, not a wall - at high energy nobody can walk into your 15m beam range, so the enemy plays around avoiding it instead of blocking it. Job order is charge acquisition first, kills second: treat the first 10-15s of every fight as an investment phase, not a damage race. Bubble reactively off incoming fire, never on cooldown or pre-emptively into a corner peek - that single habit separates good Zaryas from everyone below. Track every enemy ult; Graviton is the slowest-charging ult in the game and only worth firing with a guaranteed team follow-up. Disengage carrying energy - dying at 0% is a total loss, retreating at 60%+ energy is fine.
+- Beam pierces Deflect/Defense Matrix/Kinetic Grasp but is blocked by barriers - it kills far faster at high energy than low, so disengage extended trades while your charge is low
+- Alt-fire grenade self-splash is blocked by your own bubble but generates zero energy that way - use it to poke evasive flankers your beam can't track, and fire it at your feet to rocket-jump for verticality/escape
+- Particle Barrier and Projected Barrier share their charges - dumping both on yourself back to back leaves you bubble-less for a long stretch; splitting one self/one ally refreshes ally coverage sooner
+- Recent balance changes favor proactive ally-bubbling over reflexive self-bubbling now - lean that direction by default
+- Energy decays fast once you stop dealing or absorbing damage - weave chip alt-fire hits between engagements purely to reset that decay timer
+- Take Extra Oomph (major, beam generates energy while any barrier is active) as the default in brawl/dive; switch to Energy Lance (beam cleaves a 2nd target) on wide-open poke maps vs clustered squishies
+- Spotter (minor) is close to a default pick - it turns every proactive Projected Barrier into a mini speed+heal package for the ally
+- Bubble-baiting (the core skill): walk in, eat 2-3 shots on naked hp, THEN bubble - maximizes the window the enemy is already committed to firing. Never pre-fire into fire that hasn't started
+- Corner bubble-baiting: pop the bubble at the exact corner transition so you bank the last burst of chip damage you'd otherwise dodge for free
+- Double-charge chaining (bubble > break > rebubble) is a legit energy farm only vs teams too slow to punish the post-bubble window - not a default habit
+- Dosey-doing: walk directly past a low-threat tank (no burst/cc up) to shoot the backline behind him, bubble kept in reserve as a safety net not a plan - don't try it on a Hog/Orisa with cds up
+- Don't focus fire enemy tanks - less charge off armor and harder to kill; walk past them and beam the healers instead
+- Stop reloading reflexively - burn the full clip before right-clicking into a reload
+- Hold Grav Surge for a guaranteed team follow-up ult (Dragonstrike/Barrage/Blossom/RIP-Tire/EMP/Molten Core) - losing it for 0 kills because nobody else had ult up is the #1 macro mistake
+- Grav stops dead on any barrier, including an enemy Zarya's own bubble - fire it through doorways/chokes, not into shields
+- Solo-grab an isolated tank, or an enemy Genji right after his first Swift Strike mid-Dragonblade (no dashes left to escape) even with zero team follow-up - it's still worth it
+- Bait-grav: throw it into an obvious choke to force a defensive cd burn (immortality field/suzu/transcendence) even at 0 kills, then punish with your team's next full engage
+- Always reload before firing grav - the reload animation mid-ult wastes nearly half the duration
+- Bubbling yourself or an ally mid-freeze cleanses Mei's slow/freeze - use it right as the freeze would land to deny the kill
+- A bubble that breaks during an incoming ult (self-destruct, RIP-Tire, pulse bomb) fully negates it if it was up at the moment of impact - hunt these trades for free charge
+- Cover discipline: your hp is entirely soft, no armor - duck under 50% into cover to let regen/heals catch up rather than fighting through it on cd-starved bubbles
+- Play slightly further forward than your team once you're at high energy - you're the threat that should be eating attention, not hiding; formation is spread-and-trade, not stack-behind-tank, since you provide no wall
+- Don't chase mobile flankers (Tracer/Genji/Sombra) alone - zero mobility means you lose the position fight even if you win the dps race
+- You still have real weaknesses on vertical maps against dive teams who know what they're doing - high ground denies your beam range (Kajor)
+- Hardest real counters aren't tanks: Symmetra's turrets/beam punish your range and mobility, Brigitte's Whip-Flail knockback is NOT blocked by your bubble (blocks damage/cc, not physical knockback), Lifeweaver can Life Grip/Petal a target straight out of your Graviton, Baptiste's Immortality Field can fully no-sell a grav combo - clear or bait these before committing your ult
+- Raw-damage burst is the answer to you: Bastion, and more sustainably Emre, bait your bubble cycle then burst once it's down
+- Selfish-bubble variant: when your comp has 2+ independently mobile threats (Tracer/Kiriko-style pinch), hoard both bubbles for yourself instead of spending them on teammates - you survive a full team rush while the mobile pieces draw aggro from behind (Kajor)
+- After winning a fight, push up and toss a few grenades near enemy spawn - farms grav charge and lets you absorb spam from distance before the next engage, keeping energy topped up for free (Kajor)
+- Maps: Best King's Row, Antarctic Peninsula, Paraiso, Samoa, Blizzard World - tight corridors keep your 15m range relevant and give bubble-bait cover. Worst Ilios, Lijiang Tower, Suravasa - open sightlines exceed your range and you can't close distance without eating free damage
+  Ilios: Well - the boop-kill economy punishes grouping up here; bubbling or shielding into a clumped position just sets up a bigger pit kill for the enemy, don't
+  Lijiang Tower: Garden bridge - any knockback aimed at someone on the bridge or the point's gap is a kill, including your own bubble-redirect. Pure poke with no flanker gets bullied off the ring path here
+  Oasis: Gardens - a poke anchor line wins the pre-fight chip war outright before the brawl stage even starts
+  Havana: Stages 1 and 3's open sightlines are yours - dominate them before the fight turns into a brawl
+  Junkertown: escort the payload as a moving shield by bubbling the cart directly; on Stages 1-2 hold the sightline war if defense tries to stand and fight instead of engaging
+  Blizzard World: on point C, hold the alleyway choke behind Rein's shield and peek to farm charge off the spam - the alley flanks between points punish pure poke with no plan for them, so don't push there alone
+  King's Row: hold the pink lane's long sightline on both first point and the mid-street stretch to force pressure from range; bubble behind Rein near the hotel for cheap charge
+  Colosseo: after winning a fight, keep holding Crosswalk - a single high-energy Zarya can hold the whole enemy team alone from that corner
+  New Queen Street: hold the open street sightline and contest the skywalk to win the attrition war before the transit hub is reached
+  Antarctic Peninsula: watch the side-room flank around the corridor-to-courtyard transition - a no-mobility anchor comp that ignores it gets stranded on the wrong side
+  Paraiso: coverage here is thin and mostly negative - the broken alley-heavy middle section denies your sightlines and you get run down before you can set up, treat it as a genuinely hard map despite the summary above
+- Swap if: enemy comp is all long sightlines/snipers with no chokes to fight through, or you're dying at 0% energy every fight because you can't reach meaningful range safely
+- Pairs with: Vendetta and Torbjorn on dps (steady chip damage that farms your energy without babysitting an ult window), Zenyatta on support (discord turns every beam target into a faster kill) and Lucio (his speed boost is the closest thing you have to mobility). Avoid doubling up with a second immobile tank (Orisa/Sigma/Mauga) - you need at least one mobile presence on the roster
+- Reinhardt: Contested - Kajor's Rein guide calls it very easy for Rein, his megaguide calls it neutral. His shield eats your beam for free; bubble-bait his Fire Strike/Charge, but a shatter timed off your popped bubble still catches you
+- Roadhog: Slightly favored - your bubbles block both Scrap Gun and Chain Hook and feed your charge; time your bubble on the hook animation, and once both are down you're another hook target. Don't tunnel him (Kajor)
+- D.Mon: Unfavored - armor plus mobility outclass your flat hp pool in extended trades
+- Hazard: Contested - he wins if he baits your bubbles and one-shots whoever you fail to bubble (Kajor); you win if you bait his engage and bubble the dived target (Kajor, Muma)
+- Ramattra: Unfavored - Block negates your damage without feeding you charge, and a good Vortex forces your bubbles out. You only win once he's out of Nemesis form, or if you're holding a bubble in reserve (Kajor)
+- Domina: Roughly even - her ult directly answers Graviton Surge; never fire grav into her ult window
+- Orisa: Contested - Kajor's Zarya guide calls it favorable for Orisa, his Orisa guides call you the on-paper counter. She outranges you with no falloff but has no self-sustain; watch her Fortify timing before your grav
+- Mauga: Slightly favored - close-range brawl favors your bubble-absorb-and-burst loop against his sustained gun damage. Good Maugas are coached NOT to shoot you directly - they burn your team with Cardiac Overdrive fire instead, so don't assume an engaging Mauga is free charge (Bootchop)
+- Junker Queen: Favored - bubble cleanses her Wound DoT and denies her lifesteal entirely while it's up
+- D.Va: Contested, neutral per Kajor - you win the front line, she wins on angles (Matrix does nothing to your beam, her burst mech damage is exactly what your bubble wants to absorb) but a good one beats you by boost-body-blocking you into a teammate's burst ult - the Bruiser passive does not reduce incoming knockback. Don't chase a D.Va who still has boost banked
+- Sigma: Favored, contested (Kajor: slightly favorable) - your beam pierces Kinetic Grasp entirely, only the grenade gets eaten; once his shield's down he has nothing left
+- Wrecking Ball: Favored while you hold bubbles - they tank his mines and charge you (redeznt); mostly a non-matchup since a good Ball rarely plays frontline
+- Doomfist: Favored - bubble denies most of his burst combo and cleanses on activation; he can't kill you in one rotation once you're shielded
+- Winston: Unfavored - creators agree it favours Winston: Jump Pack reaches squishies you can't, and his low damage starves your charge. Punish the Winston who dove with jump and bubble both spent

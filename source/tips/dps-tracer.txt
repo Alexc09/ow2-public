@@ -1,0 +1,59 @@
+Tracer: Playstyles: a. Flank - dual/pick off enemy backline b. Mirror - match the enemy flanker going for your own backline c. Control - force hard flankers/offangle enemies back to their team. You do not duel, every hero beats you in a stat check, so only take free trades: arrive on someone not looking at you, deliver one mag, leave before they turn. Keep 1.5 blinks available at all times and never blink just to reach a target. Time your engage ~1s after your tank commits - the later & more lethal you want it, the more cds/attention you need drawn off first.
+- Blink teleports in your movement-input direction, not your look direction - this is the whole hero. Breaks tracking mid-burst.
+- Don't blink to reach a target - walk there. Spend blinks on the actual fight, not travel.
+- Blink backwards (S) to break tracking & open falloff-safe distance - underused vs blinking along your view axis, which closes distance and telegraphs your landing spot.
+- If you dumped all 3 blinks you're 9s from any escape. Hold at 1.5 so you're never more than 4.5s from a full kit.
+- Recall doesn't save you from Stun/Knockdown/Displace/Hack - blink to safety first. Recall is last resort - react to damage you can't rewind, not to being looked at.
+- Never Recall right after landing Pulse Bomb - the 3-4s of enemy panic post-detonation is your best window in the game. Stick, blink aside, unload instead.
+- Pulse ritual: bank 2 blinks, blink > stick > blink out, same sequence every time. Only bomb targets not looking at you.
+- Never throw pulse bomb mid-duel on a target who's already dodging you - it lands under 10% of the time because aware players juke it on reaction. Only bomb during the surprise window, before they start reacting to you at all (Spilo).
+- Most pro pulses actually land on tanks, not squishies - they rarely dodge and it's guaranteed splash onto whoever's stacked behind them. Wait for the tank's anti-pulse cooldown (Orisa Fortify, Doomfist Block) to get used up naturally, then stick - don't try to bait it early (Spilo).
+- Stick + full mag (585) kills most tanks outright: Doomfist, Sigma/Zarya/Ram/JQ, Orisa/Hazard, Winston, Reinhardt/Mauga/Ball. DMon (600) and Hog (650) survive it.
+- Don't bomb into a live Suzu/Life Grip/Kekkai Sanctuary - instant cleanse of a stuck bomb.
+- Gun falls off hard past 10m - don't fight past 12m, a flawless mag there won't kill a 225, you're donating ult charge.
+- Spray the full mag inside ~5m on a pinned target. Burst 3-shot taps 7-12m vs a strafer - if your reticle lags, stop firing and re-acquire, don't mash.
+- Every bullet refreshes -30% antiheal. An 80 dmg trade you "lost" still shuts off their pocket healer for 3s.
+- Reload = 1s stationary. Never reload the second before Recall (it reloads free) - dump remaining bullets & Recall instead.
+- Fight from beside/behind the enemy's frontal cone, never dead in front - you take less chip and get shooting first while they turn.
+- Only duel on kill likelihood: tank already committed, an enemy cd visibly down, or target already low. An open angle alone isn't a green light.
+- Won fight: don't chase into their spawn, rotate to the next angle. Lost fight: you're the stall - poke the outskirts, force touches, never die 2s before your team.
+- Health packs are a flank waypoint - route your flanks through them.
+- Don't chase your own damage number - lowest damage, highest kills-per-damage in the role is correct for Tracer.
+- 'Drop aggro' is its own technique, distinct from finding a new target: when someone starts tracking you and nobody else is free, break LOS for 2-3s, then re-emerge for the same trade (Spilo).
+- Spike and decay: an engagement's value collapses the instant your target turns to face you - jump to the next surprise or drop aggro rather than extending the same fight chasing a clean kill (Spilo).
+- Use reload and post-kill windows to deliberately look around and regain map awareness - the single biggest fix for tunnel vision (Kajor).
+- Hidden clock: every fight has a ~10-30s window before your team loses it outright if you've landed zero free trades. Burning that clock deciding on a long flank is riskier than taking an immediate shorter surprise (Spilo).
+- Stale tip flag: old guides push 'Flashback' (Recall refunds 2 blink charges) as the must-pick major perk - that perk was removed 10 Feb 2026. The current major choice is Quantum Entanglement vs Blink Packs.
+- Maps: Best Push (open, symmetric, no fixed choke) and tight Control (Ilios/Lijiang/Nepal). Worst Hybrid first-point chokes (King's Row, Midtown, Blizzard World) - defender highground over a narrow attacker lane, no safe wide angle exists.
+  Busan: hold the coastside area next to the garden on Sanctuary even when the main fight is at the pavilion - the central drum building hides a mega health pack, route a support to it too
+  Ilios: Well - dive is the default here, your kit turns a single won duel into a full pit kill alongside any hard CC
+  Lijiang: Garden - take the jump-only middle route and ring path for early control, expect a rougher fight on Night Market and Control Center
+  Nepal: Village's rim boop kills force 1v1s the ground team can't win; Shrine has aerial-bypass routes worth taking
+  Oasis: City Center - use the ring-and-jump-pad verticality to isolate supports on the ring while your team collapses from the ground
+  Circuit Royal: take the far-side flank to the bridge high ground instead of the straight road - it pulls defensive attention off the balcony
+  Havana: the side-street flank on Stage 1 and the fort's left opening on Stage 3 bypass the long sightlines on attack; the same Stage 1 side-street doors are your flank on defence
+  Shambali Monastery: Point 1's long back-area flank route is built for you; Point 2's right-side flank window catches rotating supports almost every game
+  Watchpoint Gibraltar: rush the Airship high ground the instant Point 2 caps, dive the Point 3 bridge directly, and keep the payload moving yourself while the rest of the team fights for high ground
+  King's Row / Midtown: the statue wraparound (King's Row) or subway entrance height (Midtown) are dive setup spots when paired with a tank - solo, the narrow first-point lane punishes you
+  Aatlis: from Station, wrap fully behind the enemy high ground via the far-side underneath route past the mega health pack near the coast - most teams never check this angle
+  New Queen Street: use the skywalk and subway together to bypass a contested street stalemate and hit the backline directly
+- Swap if: enemy is a Widow/Hanzo-style poke core with no isolated target ever in range - your team fights at 30m while you can only work at 10, zero cover fire, every trade is solo.
+- Pairs with: DMon (dive ult amps your mag into a guaranteed one-clip), Zenyatta (discord your mag), Torb/Sym (hold the flank you just left so you're not mirrored back by an enemy flanker).
+- Junkrat: hardest matchup - his frag+mine combo is 125+, Steel Trap roots you and you have no escape once it's triggered. Blink over untriggered traps only.
+- Cassidy: 2 shots (0.5s apart) kill you - eat the first, be gone in 500ms.
+- Hanzo: full-charge headshot is 250, he only needs a ~0.5s draw to lethal you.
+- Roadhog: one hook is one death, avoid entirely.
+- Bastion (Assault, immobile): stick + 2 bullets ends him.
+- Widowmaker: you invalidate her range and perch, her SMG loses point-blank.
+- Sombra: Hack removes both your blink and Recall - shoot her if you see the hack cast (you win that gunfight), else blink away before the cast completes.
+- Kiriko: Suzu cleanses a stuck bomb entirely - don't bomb into it.
+- Ana: not the hard counter reputation says - sleep and nade are both dodgeable by moving unpredictably, and Recall cleanses the nade.
+- DVa/DMon: Matrix eats the bomb projectile only, never a landed stick - bomb only after Matrix is spent.
+- Wrecking Ball: stick+mag (585) is a threshold kill, but Adaptive Shields can bank bonus shield off recent CC right before you land it - confirm his shield bar is down before committing (Redeznt).
+- Sierra: can't contest her on high ground - it's a no-go sightline, not a duel, until a Lucio beat or chip damage pokes her near half HP (Kajor).
+- Symmetra: soft-counters you - her optimal range is your close band, expect turret/beam pressure the instant you engage (Abby).
+- Venture: Shield Bash rewards them for intercepting your dive with speed + instant heal - don't blink into a tracking Venture, make someone else eat the bash first (Karq).
+- Hanzo: pack-hack minor perk denies your flank-route health packs for 30s - check a pack is actually live before routing through it (Kajor).
+- Lifeweaver: pre-places a Life Grip pod before you're even on him so he's banking 2 pods of sustain cold - his 'easiest matchup' rating is a trap, Life Grip still cleanses your stuck bomb.
+- Juno: one of her hardest matchups even though her small hitbox helps a little - by her own coach's admission you remain one of her biggest problems (Aspen).
+- Baptiste: Exo Boots jump clears your Blink chase vertically, but only if he uses it before you're already on him - catch him grounded and he has nothing (Karq).

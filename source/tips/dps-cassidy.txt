@@ -1,0 +1,45 @@
+Cassidy: You outrange most heroes - play at distance, maintain sightline & cover, don't close the gap unless up against sniper comps. Keep Roll & Flashbang for DEFENSE when enemies push your offangle - don't use them aggressively. Don't sit in main - take soft flanks and angles throughout the fight, timed to when your team pushes. Hard Flank poke/brawl comps that lack mobility & range (Rein/Orisa/Ram). Against dive, don't stack on team or isolate - hold positions to peel for each other & poke out dives before they engage. Deadeye for a. Zone space b. Aggression (hyper-early or late midfight) c. Counter enemy ult (Blade, Railcharge, Flux).
+- Against poke comps (Widow/Ashe) - take shorter sightlines alongside an offangle instead of hard flanking.
+- Against dive - rotate to new flanks the instant your dive crew (Doom/Ball/Winston) engages; enemy attention is on your tank so you're free to move.
+- Combat Roll is a defensive tool only - it halves incoming damage rather than granting immunity (not an i-frame), and Hinder/Stun/Sleep/Hack/Displace all cancel it, so don't lean on it to survive those effects.
+- Flashbang does NOT stun (reverted 20 Jun 2024) - it slows and silences movement abilities/crouch. Use it to lock down a committing flanker/diver, not to set up a stun combo.
+- Flashbang > headshot near-guarantees a kill on Tracer/Genji/Sombra/Doomfist the instant they commit to your backline.
+- Never blind-fire Flashbang or Fan the Hammer directly at a Genji holding Deflect - throw the flash to the side/above his hitbox so splash still Hinders without giving him a target.
+- Fan the Hammer wastes most pellets past close range - treat it as a 150-200 dmg finisher, not a lead. Most Cassidys replace it entirely via the Silver Bullet perk.
+- Silver Bullet (major perk) is the default pick almost every game. Only skip it for Rollin' Round-Up when starved for sustain vs poke comps with no pocket.
+- Bang Bang (minor, gives a 2nd flashbang) is the higher-pickrate minor overall for dive lobbies; Giddy Up (Roll gives a movement speed burst) is preferred at high rank for cleaner disengages once your aim covers the CC gap.
+- Deadeye locks onto the CHEST not the head - a target's head poking out with torso blocked will NOT let it charge. Cancelled instantly by Stun/Hack/Sleep/Displace, NOT by Hinder or slows.
+- Don't pop Deadeye without checking for Sigma/Symmetra walls, Sleep Dart, Hack, or an enemy Matrix in your cone - all cancel or waste it for nothing.
+- Damage to tanks gives 40% less ult/perk charge - farm squishies, not tanks, whenever the fight allows it.
+- Jiggle-peek from cover rather than walking forward onto space you already threaten - same damage output, less risk.
+- Don't chase fair 1v1 duels - sucker-punch off-guard targets instead of announcing yourself into an even fight.
+- Maps: Best Nepal Sanctum and open-sightline Control maps with any pocket healing - you outrange almost everything. Worst Suravasa and Ilios (poke/sniper-friendly, high-verticality) - you can't contest elevated sightlines or out-range snipers there.
+  Nepal: Sanctum - roll-tech off the dresser prop behind the point to reach the mega high ground fast; watch the exposed side balconies, that's how attackers bypass a held interior choke.
+  Circuit Royal: the sightlines run long enough that pure poke beats you before your burst window opens - don't hard-commit early, work the shorter angles instead.
+  Havana: against a non-sniper comp you're safe to hold the high ground from the start; against Widow/Ashe play it cautious.
+  Junkertown: roll-tech off the machinery near the third checkpoint to grab the Scrapyard's high ground quickly.
+  Rialto: roll-tech off the planter near the Stage 1 bridge - faster than walking the ramp, gets you the high ground before the enemy arrives.
+  Route 66: if the enemy has the stronger brawl, let them push into the saloon/bunker interior first and punish the overcommit rather than trading in the open street.
+  Watchpoint: Gibraltar: once your team holds the top of Airship, push your soft-flank angle aggressively - the map opens up for backline heroes.
+  Numbani: on defense at first point, hold the far bridge/walkway for sightline value while brawlers hold Top - gives vision of all four approach paths.
+  Runasapi: pair with a Rein anchoring the temple archway and punish from mid-range as the fight moves through the terrace.
+  Suravasa: your single worst map - no rotation tool means you're late to contested points or alone and dead before the team catches up; only play Cassidy here in a dedicated flanker comp built to win individual fights, not the rotation race.
+  Flashpoint (all three maps): as a slow, no-mobility pick you structurally lose the rotation race even when you win the fights you show up to - weigh that before locking in.
+- Swap if: enemy runs D.Va (your hardest counter) or a Widowmaker/Sojourn poke comp you can't close distance against.
+- Pairs with: D.Va/Junker Queen/Symmetra (create space/distraction/pocketed flank window for your poke), Sombra (EMP strips barriers/Sleep/Hack/Hooks before you Deadeye), Mercy pocket (lets you play fully at range). Avoid doubling up flank angles with another flanker on your own team - it removes pressure from main and makes your whole formation kiteable.
+- D.Va: hardest counter in the game - Matrix eats Peacekeeper, Fan the Hammer AND Flashbang, boosters close distance faster than you react. Play the opposite side of the map, preemptively flash the floor she's boosting into.
+- Roadhog: extreme risk despite being an easy farm target - land a hook on you and you're dead with no defensive tool to survive the follow-up.
+- Reinhardt: strong for you at range (his shield eats your poke but he can't punish back) - never approach for a Fan the Hammer finish, you die to Rocket Hammer first.
+- Sigma: even/medium risk - Kinetic Grasp shuts down your abilities, his barrier denies Deadeye sightlines. Stay outside his Hyperspheres spam range.
+- Widowmaker: your worst matchup - no falloff, one-shot headshot range, her hook repositions clean out of your Flashbang threat. Play exclusively behind hard cover, never challenge the sightline.
+- Tracer: swings even-to-strong once you land the opening headshot - Flashbang fully denies her Blink/Recall escape.
+- Freja: strong matchup - Updraft is loud/telegraphed, punish her before she gets height (asydix). On KOTH/Flashpoint this and your Echo matchup both get easier - no flank routes forces face-to-face fights you win by default (awkward).
+- Venture: mutual matchup, not a clean win - your poke annoys their dive, but your zero mobility is exactly what their burst is built to punish once they close (ocie).
+- Zenyatta: extreme risk both ways - Discord kills you in 2 bodyshots, but he's also your easiest one-shot-adjacent kill if you flank him. Good Zenyattas sit 20m+ away specifically to stay outside your effective range (karq).
+- Ana: Sleep Dart cancels a committed Deadeye for free and reverses the duel.
+- Kiriko: no-falloff Kunai two-taps you from ranges your gun can't answer, and Suzu cleanses your Hinder mid-engage.
+- Baptiste: Immortality Field hard counters Deadeye specifically - negates the killing shot outright, confirm it's down or destroyed before committing your ult.
+- Symmetra: has a lot of tools to evade a channeled Deadeye (TP out mid-channel) - don't bank on locking her down with it like an immobile target (nerdbrain). Her Hovering Barrier build also explicitly counters long-range hitscan burst like yours.
+- Lucio: a team holding/using Sound Barrier can just survive a landed Deadeye through the shield HP (documented OWCS case, Twisted Minds vs T1) - confirm Beat is down or spent before committing the full channel (ocie).
+- Orisa: pick Cassidy over Sojourn against her specifically - her armor blunts Sojourn's railgun value more than it blunts your headshots (sierra).
+- Wrecking Ball: dive players are coached to abuse your zero mobility and strike from an angle you can't reach - tighten positioning the moment a Ball is live (redeznt).

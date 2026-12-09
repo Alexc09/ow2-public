@@ -1,0 +1,49 @@
+Genji: Poke-dive hybrid, not a pure flanker. Against low-mobility poke backlines (Ashe/Widow/Zen) - spam shuriken from offangles, farm Blade at range. Against low-range comps - full dive & assassinate. Swift Strike is a disengage tool first, only dash forward when the kill is guaranteed. Deflect is proactive, not a panic button - commit it before you're already being shredded, not after the first real hit. Slow, accurate Blade swings kill more than frantic dash-cancel chains.
+- Shuriken rewards tracking at range - lead & hold, no falloff so don't hesitate to spam at distance. Fan of Blades only inside ~8m, wastes ammo at range.
+- Swift Strike resets instantly on ANY elim credit, an assist counts - dash through a target your team is finishing and chain straight to the next without landing the kill yourself.
+- Deflect only blocks a 90° frontal cone with turn-lag to redirect - pre-aim the threat direction before it arrives, don't react to the visual and snap.
+- Deflect blocks melee/extended-melee (hook, whip shot) but sends no dmg back on those. Pierced by beams/shockwaves (Tesla, Sigma Accretion, Sound Wave) - not deflectable, don't rely on it.
+- Cancel Deflect into wall climb to skip its 0.192s recovery window - the biggest unused defensive tech on the hero.
+- Wall climb doesn't reset your double jump - climb, release, air-jump off it for extra height and an unpredictable angle.
+- 250hp two-volley combo: Dash(50) + volley(81) + melee(40) + volley(81) = 252 - kills any 250hp hero with zero crits needed if every star connects.
+- Blade: 110/swing. Two swings (220) kill up to 220hp outright, three (330) kill any non-tank in the game. One swing chunks a support to critical - a near-guaranteed pick on an isolated support.
+- Anti-heal: any tag (shuriken or dash) cuts incoming heal 30% (15% on tanks) for the debuff duration - a "wasted" poke still degrades their next heal, factor that into commit-vs-disengage.
+- Vs armored tanks shuriken drops to ~20 effective/star, and tank dmg is 40% less ult charge - don't farm a shielded tank, go find a squishy angle instead.
+- Take side routes only once the fight is inevitable - burn cds rotating early and you arrive with nothing to punish a good peel.
+- Enter your offangle ~0.5s after your tank's engage - attention snaps to the first thing seen, that's your free angle.
+- Angle checklist before you commit: cover nearby, LOS on the team, more than one rotation option, know your escape before you take it.
+- Won fight: chain Swift Strikes through weakened targets, don't overextend for one extra kill once your team's already broken shape. Lost fight: dash out, don't dash in - if multiple cds are visibly pointed at you, Deflect or leave, don't take that fight.
+- Don't chain fast dash-cancel Blade combos until you can reliably land slow ones - the single most common way mid-rank Genjis waste a 2125-cost ult for zero value.
+- Don't sit at range spamming shuriken hoping falloff-free chip wins fights - it doesn't outpace healing against anyone who can shoot back.
+- Reload is 1.5s of vulnerability - never start it mid-engage in the open, reload behind cover or right after a kill.
+- Deflect is committed BEFORE a burst window, never held as a panic button - and 'I have Deflect up' is not a valid excuse for taking a bad angle (vpizz).
+- Target priority under stress: when multiple targets are live, the correct dash target is the one whose death actually resets your dash, not the one closest to you (Awkward/Hiku).
+- Dash discipline: if you cannot confirm the kill with dash, you must already know whether Deflect or a wall is your exit - decide the exit before the entry, not after (Hiku).
+- Maps: Best Eichenwalde/King's Row (Hybrid) - tight verticality rewards wall climb angles hitscan can't punish. Worst Oasis (Control) and open Flashpoint zones - no cover chain, exposed to snipers pre-aiming your approach.
+  Lijiang: Garden has three routes to the point - the exposed bridge, the covered back route, and a jump-only central gap only mobile heroes can take. Take the jump-only route and ring path for early control, expect a rougher fight on Night Market and Control Center.
+  Circuit Royal: take the far-side flank to the bridge high ground instead of the straight road - it pulls defensive attention off the balcony.
+  Dorado: contest the balconies directly rather than walking into the street first - clearing them lets your team push the payload under cover instead of into open crossfire. Point 1 and Point 3 both have dedicated flank routes built for this.
+  Havana: the side-street flank on Stage 1 and the fort's left opening on Stage 3 bypass the long sightlines entirely instead of contesting them head-on.
+  Shambali Monastery: the statue ledge, Point 1's back-area flank route, and Point 2's right-side flank window are all real tools - use them to deny sightlines, not to brawl the choke head-on.
+  Blizzard World: loop around the market stalls to flank while a brawl tank pressures the front, forcing the defense to split attention. The midway alley shortcuts hit the payload-defending backline before the main group even engages.
+  Hollywood: the side-exit stairway onto the first-point high ground is built for you - clear it before the main group engages.
+  Midtown: a secondary rooftop flank on the right has a wall-climb opening for you, though weaker cover. Subway entrance high ground on the first point and the second-checkpoint bridge are both dive-favorable terrain - jump onto elevation before the enemy regroups.
+  Paraiso: a mega health pack sits deep in the back alley route that wraps all the way around to the enemy backline - your double jump makes this the premier late-round flank. Vertical mobility overperforms across all three stages simply from the number of buildings and stairwells.
+  Colosseo: use the elevated arcade walkways and the Bridge to route around open mid entirely and land directly on backline supports.
+  Esperanca: the map's hidden back streets let you erase supports mid-fight against stationary poke comps that ignore flank denial.
+  Aatlis: Garden and Bazaar's jump pads are built for your linear dive mobility, and the underneath-routes at every point let you isolate the backline constantly.
+- Swap if: enemy runs a heavy shielded siege tank (Orisa or Sigma) - you contribute nothing standing behind the barrier and get baited into risky solo dives out of boredom.
+- Pairs with: Zarya (bubble turns your dive into a hard-to-punish burst window), Ana (Nano-Blade - amp turns a 2-3 swing kill into 1-2, stay in her sightline between engages).
+- Wrecking Ball: hardest counter in the game for you - out-mobiles you, Deflect doesn't touch Grapple/Piledrive, his mines punish predictable dash lines.
+- Winston: nearly as bad - Tesla Cannon is a beam (undeflectable) that tracks you, Jump Pack chase-down erases your disengage advantage.
+- Zarya / Doomfist: also win the 1v1 more often than not.
+- Reinhardt / Sigma / Roadhog: close to neutral or favor you at range - stay on Rein's blind side and above him; Sigma has no gap-closer outside Accretion, watch for it before dashing.
+- Moira: near-unwinnable 1v1 - Biotic Grasp locks on regardless of mobility, can't be deflected, Fade outruns your dash.
+- Brigitte: never solo-commit - her shield eats shuriken, Whip Shot/Shield Bash interrupt anything you start, Repair Pack outsustains your damage.
+- Kiriko: bad matchup on paper (Suzu cleanses, Swift Step escapes) but her low hp means a partial connect kills her before Suzu timing saves her - engage decisively or not at all.
+- Anran: hardest DPS counter - she out-brawls and out-sustains you in the exact range band you want to fight in.
+- Bastion / Widowmaker / Ashe: you beat these if you close distance unseen - deflect their scoped shot on approach, chase Bastion's rear weak-point and punish configuration switches.
+- Pharah: severe disadvantage per the official wiki - her splash punishes predictable dash lines and you can't close vertical distance before she unloads. Ignore/out-rotate, don't dive her.
+- Venture: Shield Bash gives them speed + instant heal on connect vs any jumping flanker - don't Swift Strike into a Venture already watching you, that's the bash bait working.
+- Sombra: a Sombra not shooting you is usually waiting you out - she holds Virus until you commit Deflect, then punishes the recovery. Don't burn Deflect reactively on a stray shuriken.
+- Zarya dispute: counterwatch's 1v1 rating favors her (+7.7), but Kajor credits burst DPS like Genji/Tracer for ending her dominant meta stretch at the team level - she still wins the duel, but your dmg output is a real answer to a Zarya-centric comp overall.

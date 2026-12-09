@@ -1,0 +1,52 @@
+Winston: Your first job is to establish whether the enemy is LOOKING at you. Set up on an angle that keeps sightline to your backline but forces them to acknowledge you (side platform, not their faces), retreat before they collapse cds, and only hard engage once your team is actually walking forward. Setup > distract > team advances > engage. Skipping to hard engage is the single biggest way winstons lose fights. Don't force dives - you have no burst & no big sustain, so forcing a kill when your team isn't ready kills you fast.
+- Advantages to engage: Ult / CD / Numbers / Positional / Health. Without at least one, stay in staging & use mobility defensively (2v1 their flankers with a teammate)
+- Don't dive high mobility enemies - high risk, you can't confirm it
+- Zoning counts as value. Sitting on their backline without landing damage is still doing your job, especially in the mirror
+- Callout every engage. One word ("going", "diving"). A silent jump with no followup is a solo feed even if your team could have joined
+- Combo: pre-charge alt fire > leap > release the full 60 at the apex > melee 40 right before landing
+- Alt fire charges free during a leap (jump doesn't interrupt it) - always pre-charge on approach
+- 3 jump heights: High (scouting, most exposed, feeds ult charge), Medium (claim high ground - main space jump), Low (fastest traversal, bounce-hold on landing to keep momentum)
+- Early input jump (direction held BEFORE pressing) changes trajectory hard; late input barely does. Hold Back + look up = near vertical peek
+- Scout before you commit: jump high, sweep both flanks, THEN pick your playstyle. Seeing nobody is useful info too
+- Bubble: Don't place it the instant you land - save it for the actual punish window
+- Bubble blocks outgoing HEALS too - drop it between their support & their target during a burst window
+- Bubble-jump: pop barrier at the bounce frame of a low landing to land near its edge, ready to bubble dance
+- Use Jump Pack liberally for repositioning & passive heal procs even when not attacking - it's nearly free
+- Cooldown trade framing: forcing their tank's defensive cd or pushing them back is a good jump even at 0 kills
+- Don't chase a fleeing target under 50% without bubble - your damage can't close it fast enough
+- Primal: Reactive > proactive. Best as a panic button (full refill, ignores antiheal) or to SPLIT a grouped team with knockback. Your jump resets much faster during rage - use it to pin ONE isolated target in a corner, not to fight a 5 stack
+- Rage has no iframes - bait their grav/emp/cage first
+- In dive mirrors, spend your team's resources keeping YOUR backline alive first rather than trading backlines symmetrically - force out the enemy Sombra/Winston before committing your own dive. Worst case you're even; trying to trade backlines risks losing yours while theirs survives (Kajor)
+- Frontlining only pays off if it's farming Nano setup - you lose the 1v1 to every enemy tank in the game, so never hold space expecting to win a duel (Kajor)
+- If an enemy Sombra is within jump range during staging, jump her immediately to force her out - one of the few always-correct proactive jumps (Kajor)
+- Zoning value compounds in dive mirrors specifically: sitting in their backline without landing damage denies their Winston the freedom to dive or to peel for their own team (Kajor)
+- Maps: Best Ilios, Busan, King's Row and other Hybrid maps with tight side-rooms, Lijiang Tower Garden - verticality and elevated platforms let you contest, disengage, and bubble-dance chokepoints. Worst long-sightline Escort maps and open Push plazas (Colosseo, Esperanca) - Widow/Ashe/Sojourn whittle you down before you can close, and you have no ranged answer
+  Ilios: Well - dive is the default pick for the boop-kill economy here, your melee knockback alone can convert a won duel into a full pit kill. Watch for Mercy/Pharah/Echo/Lucio/Ball escaping the pit on a knockback that isn't lethal
+  Lijiang Tower: Garden - use the jump-only middle route and the ring path to steal early control; accept a rougher time on Night Market/Control Center in exchange
+  Nepal: Village - the boop geometry near the rim gives you a free kill off any won 1v1, force those duels there rather than fighting in the open
+  Oasis: City Center - Jump Pack onto the elevated ring path, isolate a target (a support is ideal), drop back to the ground team. This skips the ground approach entirely
+  Dorado: contest the balconies directly instead of walking into the street first - clearing them lets your team push the payload under cover
+  Junkertown: use the side routes around the farm and gate structure to force the scaffolding sniper off their perch before your team commits to the front door
+  Rialto: avoid committing to a dive here - there's no safe way to cross the open bridges, and a failed engage into the canal is a self-inflicted death via enemy knockback
+  Route 66: use the bunker's moving platforms and each stage's high ground for constant isolation angles without crossing open ground
+  Watchpoint Gibraltar: stage through the boxes, Airship, and bridge as three consecutive dive platforms on attack; on defense, hold the high ground adjacent to the backline purely as a drop threat rather than a frontline
+  Hollywood: Jump Pack straight from spawn onto the side-exit stairway high ground on first point to deny the enemy an uncontested perch before the fight starts
+  King's Row: use the first-point high ground and the statue wraparound to stage multi-angle dives that isolate a single defender before the rest can peel
+  Colosseo: don't force Jump Pack dive in the opening mid fight - long sightlines and zero verticality punish it; wait for the arch/Crosswalk chokes where corner-and-barrier play works better
+- Swap if: enemy comp is snipers/poke with no verticality to jump onto, or their backline runs with Ana/Zen who punish your dive faster than you can close - take a poke/brawl tank instead
+- Pairs with: Zarya/Reinhardt as sequential engagers (their bubble/shield covers your dive commitment, your pressure sets up their grav/shatter), Tracer & Genji (dive together to split enemy attention & cds), Ana is close to mandatory (nano turns your dive into a real kill threat, sleep punishes anyone chasing you), Kiriko's Suzu & Zenyatta's Discord convert your setup jumps into actual kills. Anti-synergy: static sniper comps on your own team (Widow, Ashe) get nothing from your dive pressure
+- Poke tanks (sigma, zarya, JQ, orisa, rein, ram, hog): You lose every straight 1v1. The matchup is never you vs the tank - it's you fighting for space & angles AROUND them to reach isolated squishies. Frontlining an orisa/rein means something has gone wrong
+- Dive tanks (dva, ball, doom): Becomes a trade race. Doom has too much mobility to outposition - just trade backlines. DVA is the exception, she can actually peel
+- Rein: You win. Tesla ignores his barrier entirely, chip everyone hiding behind it
+- Zarya: You win. Lower hp, no escape once isolated. STOP firing when she bubbles to deny charge
+- Sigma: You win. Tesla pierces barrier & grasp, no mobility to punish your retreat. Watch accretion mid-leap
+- Hog: You lose. Giant hitbox eats hook+shot from further out than most heroes
+- Mauga: You lose on flat maps; on vertical maps you dive backlines he can't climb to. Forced crits ignore bruiser passive, cage denies your only defensive tool
+- DVA: You lose. Her burst outpaces you at range & boosters catch your retreat
+- Bastion: You lose. Big hitbox + you take crits = sentry deletes you
+- Ball: Even. His mobility matches yours but raw hp out-trades you 1v1 - bring a teammate
+- Doom: Even. Bait punch with jump pack air control, but his shields make tesla weak
+- Mirror Winston: Stalemate - only worth engaging an enemy Winston who's already low on hp
+- Freja: she counters you hard - her Updraft timing beats your Jump Pack dive, and she can peek you vertically to break your bubble angle before you get to use it (Kajor/Asydix)
+- Sombra: times EMP to your bubble - she waits for you to commit Barrier Projector over the team, then strips it and everyone inside the instant it drops (Questron)
+- You're the front-to-back matchup for clumped teams: diving a grouped enemy team feeds their chain/cleave damage a tighter cluster instead of breaking it up (KarQ)

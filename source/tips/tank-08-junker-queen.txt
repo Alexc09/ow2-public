@@ -1,0 +1,50 @@
+Junker Queen: Pure Brawl/berserker - survivability is literally a function of how many enemies you're wounding (Adrenaline Rush heals 250% of all wound dmg dealt). S-tier, 53.4% winrate. Treat every knife throw like a hook - a committed resource, not disposable poke; prefer killable or cd-forcing targets over tanky/mobile ones. Shout your team over yourself by default - 75 overhealth to 4-5 allies creates more follow-up than 200 to just you, you're a support-multiplier tank. Bait cds (Fortify, Kinetic Grasp, Power Block, bubbles) w/ cheap pokes before committing Carnage or Rampage. Don't die for Carnage - check hp/Shout availability/aggro before greeding one more swing.
+- Scattergun rewards standing still for a beat before firing (tight spread) - don't strafe-spam it like a dps shotgun. Falls off fast past 15-25m, don't fire it as a poke tool
+- Jagged Blade can be recalled mid-flight before it hits anything - legit disengage/fake-out/info tool, not just a combo starter
+- Commanding Shout has no cast time - can be weaved mid-animation of anything else, always cast it the instant it's up
+- Carnage's cd refunds per enemy hit and loops fastest vs grouped teams - always look for a cluster to swing into. Only ~0.144s active hitbox - flick your crosshair across the group within that window to multi-hit
+- Rampage (ult): wound applies -100% healing received. Two passes reliably kill a 200hp hero even through some healing - a legit stall-breaker vs turtling backlines
+- Adrenaline Rush heals off wound dmg dealt (blade+Carnage+Rampage stack independently) - not reduced by global anti-heal, and instantly heals the remaining value if the target dies. Wounds ignore armor entirely but are cleansable (Suzu, Zarya bubble, Ana nade removes future wound-heal)
+- Knife-retract micro: reposition a stuck knife by moving yourself before pulling so the retract yanks them somewhere favorable. vs Ramattra specifically: don't retract mid-Nemesis-Form (armor/Block make it low value) - wait til the form is ending or just ended
+- Crouch-pull: walk into melee/dash range, crouch, then recall knife - evades point-blank engage abilities (Rocket Punch, Overrun stomp, Nemesis pummel) while you still land the pull
+- Breakpoints: 2 point-blank Scattergun volleys (160, pre-falloff) + Carnage impact (105) exceeds 250hp - full combo two-shots most supports
+- Perks: Rampant Charge (Unstoppable on Rampage cast + refunds 6s cds) is default vs any stun tank (Orisa/Sigma/Rein/Mauga/Zarya). Willy-Willy (+100% recall radius, +30 pull dmg) default major - real AoE/pull tool. Battle Shout (Shout reloads gun + allies +50% reload) vs ammo-hungry hitscan allies. Savage Satiation (Carnage lifesteal 100%, IS reduced by anti-heal) vs poke/kite comps landing Carnage inconsistently
+- Don't burn Shout to walk out of spawn or close neutral-phase distance - you'll be without it exactly when the fight starts
+- Don't fire on cd at a shielded/high-hp tank - 8 shots empties fast, you'll dry-reload when a squishy appears
+- Don't Rampage into an active barrier aimed at the target - eats the charge for zero payoff while you're locked in the dash animation
+- Don't treat Adrenaline Rush as positioning discipline - it heals off wounds you land, not passively; whiffed abilities heal nothing
+- Don't Rampage blind into unknown stuns w/o Rampant Charge - Sigma Accretion, Ana Sleep, Orisa Javelin, Cassidy Hinder all cancel/neuter it
+- Target priority for the knife isn't tank-first or squishy-first by default - hit whoever is genuinely killable or guarantees a cd-forcing trade; against a Lucio/Juno backline you likely can't reliably land it, so a Mei or Ram up front is often the more reliable knife target than chasing the backline (kajor)
+- Commanding Shout's primary job is enabling YOUR OWN aggression (extra speed+hp to go in or survive a knife-into-brawl), not just topping teammates - don't get your Shout forced early by bad positioning (crossing open space, getting split/isolated) since a wasted-early Shout leaves you with zero cushion when the real fight starts (kajor)
+- Rampage triggers cleanly off HP/cd/positional/numbers advantage stacking, same read as any other ult - look for moments you're topped up, your cds are back, and the enemy backline is clumped on low ground before you commit it, not just "fight started" (kajor)
+- Against a Kiriko, bait Suzu with sustained pressure on one target before committing Rampage or a big knife pull - if they cleanse, you traded a cd for a cd; if they don't, you get a free kill either way (kajor)
+- vs Symmetra: her own coaching says never take the point-blank duel, she loses it almost every time up close - expect her to play around her TP, blinking away during your Carnage windup, then punish you from range with a charged beam once she's powered up. Deny the windup tell by approaching from an angle she can't pre-aim, or feint the swing to bait the TP blink first (nerdbrain). Also remember: standing even slightly past 15m cuts real pellets off your Scattergun before you hit full 25m falloff - don't assume "close enough" is point-blank when you're judging duel odds against you
+- Maps: Best King's Row/Hollywood/Junkertown - tight chokes & short sightlines neutralize poke, let her close safely. Worst Circuit Royal/Route 66/Antarctic Peninsula - open long sightlines punish her lack of range before she closes
+  Antarctic Peninsula: Sublevel - win the first corridor fight outright, there's no secondary route to regroup through if you lose it
+  Busan: MEKA Base - the tight hallway punishes anyone caught mid-transition when a wall drops, force fights there
+  Lijiang Tower: Night Market and Control Center - dominate these chokes; don't force Garden's open ground the same way
+  Nepal: Sanctum's open room and balconies - Carnage Blade whiffs when the enemy plays the balconies instead of grouping, don't overcommit chasing it
+  Oasis: University - the tight halls give Carnage Blade and Rocket Punch combos room to land
+  Havana: weak on the open stages, take over once the fight reaches the Distillery - the vats kill sightline advantage and reward committed pressure
+  Junkertown: the Scrapyard Arena (stage 3) flips the map back to brawl after two open stages - solo-threaten the scaffolding angle there
+  Route 66: weak in the open stretches, close it out once the fight reaches the saloon interior and bunker rooms
+  Watchpoint: Gibraltar - weak on Points 1-2, strong once the fight compresses into Hangar 18's interior on Point 3
+  Midtown: struggles in the open middle stretches where Carnage has no bodies to connect on - wait for the tighter corridors near Grand Central and the theater approach
+  New Queen Street: highest win rate on the map (55.6%) - Carnage Blade and Rampage close the street distance fast, punish teams still setting up
+  Suravasa: don't anchor here - you arrive a full rotation cycle behind mobility tanks on this Flashpoint map
+- Swap if: enemy is a long-sightline poke/sniper comp w/ no choke to force through, or you're facing Mauga specifically (his sustained dps out-trades your burst kit even w/ crouch-pull)
+- Pairs with: Brigitte (best support duo - Rally stacks w/ Shout for double-speed engage, Repair Pack tops you up), Lúcio/Mercy close second (speed stack / dmg-boosts Rampage wound), Sojourn/Cassidy/Reaper best dps (benefit from Battle Shout reload, follow up on pulled targets). Anti-synergy: dive-only comps w/o a second brawler leave you overextended once you commit Carnage/Rampage
+- Winston: JQ wins hard - no CC/hard mitigation, once inside his bubble Rampage is nearly guaranteed
+- Wrecking Ball: JQ wins hard - no barrier to eat wounds, out-brawl him point-blank
+- Doomfist: JQ wins hard - burst beats his AoE kit, crouch-pull neutralizes Rocket Punch
+- D.Va: Favored - Defense Matrix only eats shots reactively, chunk her when DM is down, Rampage forces early boosters
+- Hazard: Contested - on paper his armor lets him walk you down (Kajor); make him engage first, then knife him back into your team
+- Domina: Uncomfortable, near even - not a Domina counter. Sonic Repulsors boops you out of Carnage range the moment the knife pulls; bait Repulsors first: break a panel (3 shots), pull w/ Gracie to force a panic boop, only then Carnage (Misha). Rampant Charge stops the boop cancelling Rampage
+- Roadhog: Contested - Misha bans him (hook + combo two-shots you, Breather undoes wounds), Kajor 2024 called it favorable on hitbox. Hold corners until hook is used; never Rampage into Whole Hog (knockback voids the ult)
+- Orisa: Your top tank counter - EDENEXEMPT's "biggest, most straightforward" JQ counter, champion JQs ban her (Kajor). Out-cycle Javelin Spin/Fortify before committing, bait Fortify before Rampage
+- D.Mon: Roughly even - armor blunts scattergun somewhat but wounds ignore armor
+- Sigma: Unfavored - range + Accretion stun punishes your long cast times, play corners, force him to overextend
+- Ramattra: Unfavored, contested (champion JQs ban him; Kajor 2024 favoured Queen away from open space) - Nemesis Form armor + Block denies burst; bait Nemesis out, punish once he's forced back to base form
+- Zarya: Unfavored - bubbles negate Rampage and wound application outright, Graviton is a death sentence w/ zero personal mitigation
+- Reinhardt: Unfavored - Barrier Field blocks pokes, Earthshatter can stun-cancel Rampage
+- Mauga: Unfavored, contested - Bootchop 70/30 Mauga (his armor out-trades your burst), Kajor 2024 said hitbox favours Queen; a real counter but Orisa and Ram are the ones champion JQs ban. Poke his armor, focus his partner

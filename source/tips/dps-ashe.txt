@@ -1,0 +1,52 @@
+Ashe: Mid-long range pressure DPS (20-35m), not a duelist — she out-damages and out-survives the average DPS but converts fewer kills, so her job is forcing cooldowns and owning a sightline the enemy tank can't contest. Scope past ~15m, hipfire inside it — never split the difference. Open every duel with the headshot, then commit the Viper's Sting follow-up on the SAME target: scoped head + scoped body = exactly 250, the whole squishy roster. Throw Dynamite 10-12s before the fight for free charge, not on cooldown for its own sake — waiting 2s for a better throw regularly turns one kill into two. Coach Gun is your only escape, so against dive, holding it is correct even if it costs you damage.
+- Hipfire spread resets 1.5s after your last unscoped shot and only starts building on the 3rd shot — the first two hipfires after any pause are pinpoint at any range.
+- You can jump while scoped without breaking ADS — use it to dodge incoming fire while still finishing your own shot.
+- Reload cancels anytime and keeps whatever's loaded — tap reload during every lull, never enter a fight under ~8 rounds.
+- Coach Gun is steerable mid-cast and still works while rooted or hindered — it's your out even under CC.
+- Dynamite's burn is armor-piercing and keeps suppressing heals for the full burn duration — detonate it early by shooting it or with the Remote Detonator perk to force a reaction instead of waiting it out.
+- B.O.B. gives NO ult charge to anyone who shoots or heals him. Colliding with a charging Rein/Doomfist/Brig/Lucio ult knocks both down — a legit defensive use.
+- Sharpshooter passive only refunds Coach Gun (your escape/reposition tool), not Dynamite — bad aim is punished twice: once in damage, once in mobility.
+- Perks: default Remote Detonator + Viper's Sting — Sting is what turns scoped head+body into an exact 250 kill. Double-Barreled only vs committed dive (a second boop within 2s can be the difference between surviving and dying). Airburst only on Push/Flashpoint chokes with clumped bodies.
+- Breakpoints: ADS head+body kills the 225hp roster (Widow/Sojourn/Mercy/Kiriko/Pharah/Sombra/Moira/Lucio). +Sting kills the whole 250hp block (Ana/Cassidy/Genji/Hanzo/Soldier/Ashe/Venture etc). Two ADS heads kill everything but Bastion. Full Dynamite burn plus one ADS shot also clears most of the roster — know these before you commit to a trade.
+- Tank damage gives 40% less ult/perk charge — ten scoped bodyshots into Reinhardt is most of your reload cycle for 60% credit. Farm the supports.
+- Own a 25-30m sightline the enemy tank can't contest. Take your angle timed to your TANK'S aggression, not before it — an early off-angle is a solo death, the same angle taken while the enemy watches your tank is a free crossfire.
+- Any position needs all four: cover to break LOS, a sightline onto squishies, distance from flank routes, and both an aggressive and a defensive rotation with Coach Gun.
+- Won fight: push the angle forward and chase — Coach Gun forward to close distance is a legit, underused aggressive option. Lost fight: leave early, a staggered Ashe gives up the team's only long-range answer for 20s.
+- Anti-dive combo: Dynamite at your own feet, then Coach Gun the flanker the instant they arrive — you take half the damage they do, and it denies a Genji's dash reset.
+- Hipfire the moment an enemy is inside ~10m — you lose the scoped slow penalty and keep your hitbox mobile.
+- Don't: play like a sniper at 45m — her damage lives at 20-35m, and neither dynamite nor a hipfire reaches cleanly past that.
+- Don't: spam hipfire into barriers, Fortify, Defense Matrix or bubbles — you're burning your reload for zero value.
+- Don't: throw Dynamite reflexively off cooldown, or hold B.O.B. for the "perfect moment" — an average B.O.B. now beats a great B.O.B. two fights from now.
+- Don't: Coach Gun a deflecting Genji or a matrixing/boosting D.Va (no boop lands, you take double), hold the scope in a 1v1, or Q into an unspent Ana/Sombra CC.
+- Ult placement: prioritize crossfire over a guaranteed hit when you can't have both — backline > flank > payload > enemy tank. Time it mid-fight after the enemy has burned Sleep/Hack/Suzu. Ana nano-boosting B.O.B. is the single strongest combo in the kit.
+- Maps: Best Havana, Junkertown, Circuit Royal — long straight high-ground-rich Escort lanes for her sightline. Worst Ilios, Nepal, Lijiang Tower — small Control circles with short sightlines and heavy vertical flank geometry.
+  Circuit Royal: the casino balcony high ground (either side) controls the whole straightaway — hold it and force attackers to eat chip before the first bend.
+  Havana: Stages 1 and 3's open sightlines are yours to dominate with poke, but don't camp point-1 high ground through extended cooldown cycles if the enemy has an answering sniper.
+  Junkertown: win the Stage 1-2 sightline war outright by holding ground rather than engaging — make the payload walk into you.
+  Rialto: hold the high ground fronting each bridge on Stage 1 and 2 to farm picks from range.
+  Route 66: the Gas Station and Western Town stretches reward sustained ridge chip before you ever close distance.
+  King's Row: play the pink-lane sightline on first point and the mid-street stretch — the other lanes don't give you a long look.
+  Numbani: hold far-bridge high ground on point 1 and the long straight into second checkpoint.
+  Esperança: the long straight streets are tailor-made for chip and headshots — use Coach Gun mobility to reach vantage points fast, and deny the side-street health packs while flanking.
+  New Queen Street: the open street is the best sustained sightline in the Push pool — contest the skywalk too, or the attrition war is lost before the transit hub is even reached.
+  Suravasa: your Coach Gun rotation tool is a real advantage over no-mobility hitscan (Cassidy) on this Flashpoint map's huge point-to-point distances.
+  Nepal: hold the upper balconies overlooking the courtyard for Shrine's pillar-and-balcony poke war — one of the only angles that works for you on an otherwise weak map.
+  Samoa: the side-building angle with the mini health pack is strong when damage-boosted; the opposite staircase perch is a good peek but exposes you badly on disengage.
+- Swap if: on a tight Control map against a flank-heavy dive comp (Doomfist, Winston, Wrecking Ball) with no long sightline available, or facing an enemy Widowmaker (your hardest counter) on a map you can't force to short range — she outranges and one-shots you outright.
+- Pairs with: Doomfist/Domina/Sigma tanks (chaos + knockups set up free scoped headshots), Reaper/Anran/Pharah as crossfire DPS, Baptiste's Amp Matrix (doubles a Dynamite thrown through the window), Ana's nano on B.O.B. Avoid: a second long-range poke hero (Widow/Hanzo/Sierra) competing for your sightline, Symmetra's TP walking your B.O.B. into a hazard, a Mei wall cutting your only sightline.
+- You beat: Pharah (easiest matchup), Jetpack Cat, Junkrat, Symmetra, Torbjörn, Bastion, Echo, Freja — all short-range or big hitboxes with no answer to a 30m sightline.
+- You lose to: Widowmaker (hardest counter) — never take the straight sniper duel, force a short sightline or an angle she has to swing wide to see. Hanzo one-shots at max charge, only duel one who's visibly missing. Anran/Venture/Vendetta/Sombra/Genji — flankers who close before Coach Gun resets.
+- Doomfist and Winston are your two worst tank matchups — both close instantly and out-sustain you up close; vertical Coach Gun dodges/suspends them. Ramattra is your best tank matchup — throw Dynamite over his barrier and detonate mid-air.
+- Supports who ruin you: Lifeweaver (Grip pulls the target out of your combo, your second-hardest counter overall), Kiriko (cleanses your burn), Ana (out-ranges you with no falloff and sleeps B.O.B.).
+- Never hold the scope in a forced 1v1 — the reduced move speed and stationary hitbox make you far easier to hit; unscoped shots are correct for a face-to-face duel even though they hit for less (Awkward).
+- B.O.B. timing mistake to avoid: popping him before the enemy commits cooldowns lets them mitigate him for free (sleep, hack, bubble). Let them burn resources first, then Bob — an unmitigated Bob mid-fight is worth far more than an early one (Awkward).
+- KD looking good while you're losing games means you're playing too passive — amp up your risk (deeper flanks, more off-angles) until your death count matches the reward you're getting (Awkward).
+- Vs D.Va specifically: she's fully immune to Coach Gun's knockback while boosting or matrixing (but you still get your own self-knockback), so wait out her boosters before using it to create distance (KarQ).
+- Vs Sigma: stay out of his beam range, wait for him to use his rock, then dynamite for the burn to land clean.
+- Vs Winston: Coach Gun him mid-jump to strand him airborne; if he bubbles pre-landing, Coach Gun sideways instead to dodge the jump-pack melee combo rather than trying to boop through the bubble.
+- Vs Junkrat: Coach Gun clears his mines outright (or walk Bob through them at HP cost); Coach Gun him during Rip-Tire's animation to save yourself.
+- Vs Genji: never Coach Gun into an active Deflect — the knockback redirects onto you and doubles it, not him.
+- Vs Sombra: listen for the hack cast and Coach Gun her from behind to interrupt it, works even at her max range.
+- Vs Zenyatta: Coach Gun or B.O.B. can still knock him up during Transcendence — he can't be killed but also can't dodge, so it's free space-denial even without the kill.
+- Rip-Tire: two scoped shots destroys it outright; dynamite-plus-burn also kills it if you don't have the angle for a clean shot.
+- Force the cleanse: dynamite a Reaper and he nearly always Wraiths to shed the burn rather than eat it; do the same to bait Ice Block, Fade, or force a Soldier out of his own healing circle.

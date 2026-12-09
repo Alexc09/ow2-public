@@ -1,0 +1,60 @@
+Sigma: Poke/zone controller who wins fights with cooldown denial & Accretion punishes, not sustained brawling - zero mobility abilities, so getting caught alone is close to a guaranteed death. Ration Experimental Barrier like Defense Matrix, not a wall - recall it the instant you don't need active cover, never park it soaking menial chip. Force the enemy's big cd (Fortify, Suzu, Cardiac Overdrive, a bubble, a slam) with cheap tools (shield presence, poke, Grasp threat) before committing Accretion - a rock into full cds rarely kills. Pick an angle pre-fight and commit; deepen when it goes uncontested rather than abandoning it to chase a peripheral threat.
+- Angle/staging rule: the enemy comp should NOT change WHERE your angle is (team staging decides that) - it only changes HOW aggressively you play that same angle, further forward or further back (Spilo)
+- Hyperspheres bounce off walls/floor/ceiling and only detonate on hitting a hero/object or after traveling far enough - bank shots around corners into backline who think they're safe
+- Point-blank direct hits hit far harder than max-range splash-only pokes despite the "Poke" archetype label - reward mid-range brawling, not pure long-range chip
+- Experimental Barrier: only the center needs to be unblocked - edges can clip past geometry for partial cover on chokes. Never propel it off a map edge, it's destroyed instantly out of bounds
+- Kinetic Grasp eats travel-time projectiles from ANY direction, including ults (Graviton, Blizzard, Dragonstrike arrow) - you don't need to face the shooter to eat it
+- Grasp can't block beams, melee, true AoE, or the Strong Projectile list: Hog hook, Ram Pummel, his own Accretion, Ball claw/mine, Junkrat trap, Sombra translocator, Sym turret, Torb turret, Lifeweaver platform, Bap Immortality Field, Illari pylon, Brig Whipshot
+- Interrupting your own Grasp channel (Accretion, Flux, stun, hack, knockdown) grants zero overhealth even if projectiles already hit
+- Accretion's direct hit knocks down (uncleansable) but splash-only just knocks back, no knockdown. The full-charge cast roots & silences you - it must be pre-planned, not a reactive flick
+- Accretion alone does NOT one-shot a 250hp hero - plan a follow-up. Direct hit + a full Hypersphere volley can delete a 200hp squishy in under 1.5s
+- Accretion's 3 uses: one-shot setup (rock > fire > melee on isolated/immobile targets), stun (deny a vital cd/ult mid-cast), failsafe (defensively onto whoever's on top of you - can flex target mid-cast to whoever's more killable)
+- Gravitic Flux lift+slam does 50% of the target's current max hp (incl. temp hp, ignores dmg mods both ends) - needs LOS from the reticle center at cast, but the damage/effect pierces barriers once lifted
+- Flux escapes: Life Grip pulls the target out entirely, Fortify prevents/removes it, DVA self-destructs or re-mechs out, Mauga Overrun/Venture Burrow prevent the lift but can't remove it once applied
+- Hold ult for 2+ grouped enemies or a team followup ready - it's a coordinated wipe tool, not a solo panic button
+- Never fire Hyperspheres and raise the barrier in the same beat - barrier deployment is a channel that blocks weapon fire
+- Sequence: barrier up > poke with Hyperspheres > Grasp the moment a scary cd/ult is inbound > recall barrier to regen > repeat
+- Before shielding, ask "if I didn't shield here, what happens?" - if it's just chip you heal back easily, don't shield. Save it for real bursts (a hitscan flick, an ult, a key cd)
+- Melee-weave: fire the 2nd Hypersphere charge then quick-melee-cancel the recovery - raises sustained point-blank dps
+- Pre-fight poke discipline: don't burn shield HP chasing a few % of extra ult charge before the real fight starts (Spilo)
+- Don't hold the barrier up constantly to tank damage - burns your only ranged self-peel and denies your own team sightlines
+- Don't throw your barrier in front of an ulting Orisa - Terra Surge pierces/damages barriers, wastes your shield hp for nothing
+- Don't grasp enemy healing projectiles expecting overhealth - grants zero
+- Don't Accretion a target with all cds up "because the window looked open" - without forcing a cd first the rock alone won't secure the kill and you've burned your main pick tool for nothing
+- VOD review discipline: don't accept "I wasted my wall/Accretion" as feedback - ask WHY (forgot in the heat of the fight? baited? correct read, bad execution?). "Good idea, bad execution" and "bad idea" need different fixes (Spilo)
+- Distinguish a positioning error from an ability error when reviewing a bad Accretion/wall - often you should have thrown it earlier because the target was already on your lane, not because the throw itself was wrong (Spilo)
+- Maps: Best Circuit Royal, Shambali Monastery, Blizzard World, Midtown, King's Row - long sightlines & chokepoint barrier holds. Worst Colosseo, Runasapi, Ilios - tight/circular geometry neutralizes his range and exposes the lack of mobility
+  Busan: play Downtown for its sightlines - MEKA Base and Sanctuary's close quarters neutralize your rock arc. Chain an Accretion into a Lucio boop off the train platform's ring-out edge for a multi-kill
+  Ilios: your value depends on grouped fights, and this map's boop economy punishes that directly - don't clump behind your barrier, it just sets up a bigger pit kill for the enemy
+  Lijiang Tower: on Night Market, use Kinetic Grasp to tank chip in the window crossfire. On Garden, bring a flanker with you or dive contests the ring path and punishes your lack of mobility
+  Nepal: on Shrine, win the pillar-and-balcony poke war; eat chip with Kinetic Grasp before committing Gravitic Flux into a grouped Sanctum push
+  Havana: dominate Stage 1 and 3's open sightlines; Stage 3's environmental drop near the fort entrance is a ring-out kill off any knockback or rock
+  Rialto: win the Stage 1 and 2 sightline wars from the high ground fronting each bridge, lean on Kinetic Grasp to survive return fire while you farm picks
+  Shambali Monastery: contest high ground first on every point, it decides the stage. Points 1 and 3's funneled sightlines reward chip damage before either team commits to the choke
+  Watchpoint Gibraltar: you dominate every long sightline but fall off at point-blank range - bring a close-range partner (Brig or a melee dps) to cover that gap
+  Blizzard World: avoid the midway alleys, your rock arc has no room to work there. Win the StarCraft plaza by controlling the upper walkways from range before the payload arrives
+  Eichenwalde: don't cross the bridge directly with no hard cover. Win the standoff from range without ever committing to the rail, force the enemy to cross into your chip
+  King's Row: play the pink lane sightline on first point and the mid-street stretch - it's the one lane with a real long sightline, let dive teammates clear the shorter angles
+  Midtown: hold the subway/train-level high ground rather than the open point on first point
+- Swap if: enemy comp is beam/hitscan heavy (Bastion, Zarya, Symmetra, Moira) with nothing for Kinetic Grasp to eat, especially a Symmetra (his hardest counter) who ramps you down before you can reposition
+- Pairs with: Torbjorn (turret covers the chokes his barrier opens), Symmetra (reinforces the same static poke angle, her beam covers his melee-range weakness), Zenyatta (Discord punishes the same targets Hyperspheres/Accretion do, matching range). Anti-synergy: dive dps (Tracer/Genji/Winston-adjacent) get no value from a stationary poking Sigma
+- Hazard: Contested skill matchup - favored only while you keep range (Accretion knocks him out of Spike Guard, Grasp eats his Wall); if he walls you off from your team or Leaps onto your hitscan he out-brawls you (Kajor)
+- Doomfist: Contested - rock him right after Power Block, before his damage empowers, or right after his ult lands; on wide or vertical maps he plays outside your range and you struggle to force him out (Kajor)
+- DVA: Contested - rock her the moment Defense Matrix ends and before Boosters; a forced-out DVA without DM is fully exposed. Watch for an allied Juno flying her through Hyper Ring straight past your poke range into your backline - no answer to that engage (Kajor). She also wins by not diving you: on a flank or high ground you can't involve yourself (Kajor)
+- Wrecking Ball: Favored - his slams are heavily telegraphed, CC the slam animation with Accretion; otherwise ignore him and pressure his backline
+- Mauga: Favored (Kajor's textbook counter) - rock is your best tool to force Cardiac Overdrive early or deny it outright; don't feed him chip damage. Community consensus (Bootchop, a Mauga specialist) calls this Mauga's single hardest matchup - an 80/20 split in your favor, says Sigma "was made to destroy" Mauga: grasp nullifies Overdrive, shield tanks the gunfight, Accretion punishes Overrun, and Flux can delete a chunk of his hp mid-stomp with no cancel
+- Ramattra: Roughly even, slightly unfavored - Pummel is a strong projectile Grasp can't eat, Void Barrier trades well against your kit at range
+- DMon: Unfavored - KarQ calls Sigma "Demon's best matchup by far": Beast Within refills her Power Barrier every swing and you have no movement to get away
+- Reinhardt: Unfavored - his shield tanks your chip all day and Charge is a strong projectile immune to Grasp - his engage is nearly unstoppable by your kit. On King's Row specifically, pros have counter-swapped into Rein purely to answer a Sigma rock-chain combo since his barrier blocks Accretion+chain outright (Kajor)
+- Zarya: Unfavored, contested - her bubble negates your rock & Hypersphere burst outright, her beam ramps hard on a stationary poking Sigma, and beams ignore Kinetic Grasp entirely. Distance and cooldowns decide it: rock her once both bubbles are down (Kajor)
+- Orisa: Favored - you out-poke her and Accretion knocks her out of Javelin Spin; flips if she gets on top of you from cover (Chaz88p, Kajor). Mechanically tricky: shield her off healing to force Fortify/Javelin early; never barrier in front of an ulting Orisa; wait out Fortify before committing Flux since it dodges the lift outright
+- Junker Queen: Favored at range - you punish her without needing to get close (Kajor), up close it's hers (Awkward); her Jagged Blade pull is a strong projectile immune to Grasp; poke range favors you if you hold distance and don't let her close with Rampage
+- Roadhog: Roughly even - Grasp can't deny Chain Hook, but barrier or Accretion on the hook timing kills most of his value, and Accretion his Breather after a hook is spent (Kajor, Emongg)
+- Sigma mirror: cooldown discipline matters more here than in brawl fights - a poke-heavy mirror (or Cassidy/Ana-heavy comps) punishes a wasted Grasp/barrier harder than close range does; conserve resources for the real engage (Spilo)
+- vs Roadhog: he doesn't care about your dps and will simply walk past your shield - don't expect the barrier to deter him (Kajor)
+- Symmetra: his single hardest counter overall - turrets/beam ramp punish a stationary poking Sigma and her beam is immune to Grasp. Never sit still in her sightline, force fights beyond turret placement
+- Lifeweaver: Life Grip pulls targets straight out of your Gravitic Flux, nullifying the ult investment
+- Brigitte: Whip Shot is a strong projectile immune to Grasp, punishes his lack of self-peel at brawl range
+- Sombra: hack strips Grasp/barrier mid-channel - good Sombras wait until your barrier is actually deployed before hacking it, since hacking a placed shield forces the recall wait + full redeploy, not just denying an unplaced one (Questron)
+- Pharah: her aerial angles dodge your Hypersphere arc; good Pharahs avoid charging Take Aim into your face since you have 3 tools to deny it (barrier block, Grasp, Accretion knockback) - punish her only once your cds are down (Asydix)
+- Juno: overwhelms you up close or skips past you onto your backline via Hyper Ring, timing Torpedoes for when your barrier's pulled back - deny this by marking the angle and blocking with barrier (Kajor/Spilo)

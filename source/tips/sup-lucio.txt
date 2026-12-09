@@ -1,0 +1,56 @@
+Lucio: 3 playstyles a. Run It (speed your team for bursts of aggression) b. Read It (diverge from team, duel isolated enemy backline) c. Relieve It (enable your offangle dps, disable enemy flankers). Song choice is a movement call, not a health call - Heal while team is stationary/trading poke, Speed while team is going somewhere, re-evaluate every few seconds. Shoot constantly - no spread, no falloff, poke into the enemy tank is free ult charge (healing tanks is taxed 40%). Boop on cd, 5s is short so a held boop is a wasted boop. Amp based on aggression, not hp bars - Speed when your team or the enemy is about to commit, Heal when multiple allies are low and disengage isn't an option.
+- Soundwave pierces barriers, Matrix, and Deflect and locks the target's movement briefly on a short cooldown - use it as a real interrupt, not just a shove
+- Combo: Boop > melee = 85 (107.5 w/ Soundwave Rider perk). Volley body > boop > melee = 173, kills 150/175hp. Volley 2 heads > boop > melee = 217, kills 200. Volley all 4 heads > boop > melee = 261, kills 250
+- Amp Heal removes your self-heal penalty entirely - use it on yourself as a panic button, close to a full self-heal over its duration
+- Amp Speed when your team's commitment is about to spike (tank engage cd, dps collapsing) or to outrun enemy commitment (nanoed rein, blizzard, deadeye, self-destruct). Amp Heal only when multiple allies are low and running isn't an option
+- Amp Speed discipline: be close enough to the fight that your team is entering it when the buff lands, not approaching it - popping early to "get ahead" usually just means the buff expires mid-walk (Rakattack)
+- Speed your tank in first. Once your team is in range, diverge - speed an offangle dps onto their angle, or go duel the enemy backline yourself
+- Attach to one DPS's duels instead of floating evenly between all five teammates - your chip damage and boop swing their 1v1 faster than either of you alone. Don't tunnel a whole fight on one player though, you have four other jobs (Rakattack)
+- Wall Ride speed doesn't count towards the global speed cap - stack it with Amp Speed for more than the cap otherwise allows. Skim (touch and leave) not stick - sticking is slower and paints you against a flat surface for hitscan
+- Settings: Backwards Wall Ride ON (off by default, the #1 reason players "can't wall ride"), Wall Jump On Release OFF (steals your control of jump distance), Wall Ride Cares About Movement OFF (stops the game guessing which wall you meant off your movement keys). Bind jump to scroll wheel as a second bind, keep your primary jump key live for actual gunfights (Eskay/Rakattack)
+- Bunny hop: hit jump the exact frame you land to keep nearly all your wall-ride speed - watch the gun-drop animation frame on landing, or scroll the wheel slowly as you approach ground and let the input buffer time it for you. About 10 hops before you bleed out (Eskay)
+- Late skim: maximize the ~0.25s window between releasing a wall and jumping for extra distance, effectively jumping off thin air - shortening it instead lets you grab the next wall faster since the re-attach timer starts when you jump (Eskay)
+- Same flat wall needs you to move a set distance before you can re-grab it - alternate forward-grab/backward-grab to stay airborne on one wall. Curved or angled walls, or a different wall entirely, have no such restriction (Eskay)
+- Positioning priority: cover (widow/burst kills through your healing), LOS (Crossfade is LOS-gated, you can't heal what you can't see), distance from flanks, ability to enable (speed to tank) or disable (boop to flanker)
+- Always take highground when the geometry allows - Crossfade is a sphere so altitude costs nothing and buys sightlines + safety from ground burst
+- Sound Barrier gives 625 overhealth for 5s that starts decaying immediately - the cast does NOT complete until you land, gravity is raised sharply mid-air, so pre-position on the ground before pressing it
+- 0.83s grace window after the cast completes - cast from total safety behind cover, then peek toward your team so they walk in and collect it
+- Beat based on aggression - absorb an enemy engage (rein swing, nemesis walk-in) or enable your own team's commit. Hold Beat for a known enemy engage ult you haven't seen yet (Dragonblade, Death Blossom, Earthshatter)
+- Beat loses to EMP (strips the overhealth outright) and to a genuine over-ult stack (Graviton + Dragonstrike). Don't beat into a fight that's already lost or already over-ulted
+- In a mirror, killing the enemy Lucio mid-Beat-cast denies the overhealth outright - track his charge like your own
+- Don't Always heal the tank - 40% less ult charge, and your effective hps does nothing for a 600+ hp body. Your aura hits 4 people or it's wasted
+- Don't healbot a full team - if everyone's topped you're generating zero charge, swap to Speed
+- Won fight: stay Speed, chase, convert the pick into map control - the rotation is the prize. Lost fight: Amp Speed immediately and leave, your survival is worth more than one extra save
+- Taxi - speed back for a respawning teammate when no fight is live, it's the cheapest macro conversion you own
+- Hunt isolated targets whose cooldowns are visibly spent - a tank camped near a ledge, an Ana caught alone right after her nade/sleep - poke first, close with boop-melee, bring a teammate along if one's free (Rakattack)
+- Custom game code VAXTA loads an aim trainer with hero select - drill the shoot > boop > melee combo there until it's automatic (ohwell)
+- Maps: Best Lijiang Tower, Ilios, Nepal, Oasis, King's Row/Eichenwalde - wall-dense, pit-adjacent geometry rewards boop kills and wall ride. Worst Circuit Royale, Gibraltar 3rd point, Route 66 outdoor stretches - open sightlines, few walls, 12m aura can't cover a spread team
+  Ilios: Well - dive is the default here for the boop-kill economy, a hard CC or melee knockback turns a won duel into a full pit kill. Wall Ride, Mercy/Pharah/Echo flight, or Winston/Ball mobility let someone escape the knock though - don't assume it's a free kill against those picks
+  Lijiang: Garden - any knockback onto the bridge or the point's surrounding gap is a kill, camp it with boop instead of trading elsewhere. Use the "no jump" wall-jump (release WASD, jump off the wall) for max height onto the rooftop pool off-angle, denying it to an enemy Widow/Ashe too
+  Lijiang: Night Market - boop reliably drops enemies off the courtyard's exterior lip, approach from the alley instead of the open lip so the trick can't be used back on you
+  Nepal: Village - winning a 1v1 near the rim is a free kill off the boop geometry, dive comps force these fights because the ground team can't win them
+  Nepal: Sanctum - Soundwave into a grouped push toward the exit door shoves the whole team into the exterior pit hazard, hold it for a clustered push rather than a single target
+  Busan: Downtown - a boop off the train platform's ring-out edge, chained after a Rein Shatter or Sigma rock, is a reliable multi-kill
+  Busan: Sanctuary - the same boop-after-CC trick works off the ring platform's edge near the rooftop fight
+  Oasis: City Center - a single wall-ride bypasses the long walk-around route to high ground, faster than climbing the normal geometry
+  Samoa: Volcano - boop anyone near the lava moat's edge for a free elimination, a documented environmental kill, don't just trade damage there
+  Route 66: Western Town - the forward-right environmental hazard is a reliable boop kill against anyone hugging that wall
+  Midtown: no environmental kill anywhere on the map - boop is a purely positional tool here, don't expect a ring-out
+  Antarctic Peninsula: Sublevel - dive comps lean on your mobility for pit-adjacent kills and the pipe-grapple point steal, contest verticality here rather than the corridor fight
+- Swap if: enemy comp is pure snipers/poke with no verticality to jump onto, or their backline runs Ana/Zen who punish your dive faster than you can close - take a poke/brawl support instead
+- Pairs with: Kiriko best (her burst heal + cleanse covers what you lack, you cover her rotations with speed). Baptiste/Ana also strong (immobile high-output, your speed is the escape they don't have). Moira on close-range maps only (stay Speed as much as possible so her Coalescence charges faster). Anti-synergy: Mercy (she wants distance and a pocket, you want to shove the team forward)
+- Pharah: hardest counter, can't hit her airborne and wall ride doesn't help against damage from above - don't duel, stay under cover, let your hitscan handle her (this is mutual - Pharah's own counter list calls out Lucio by name as a favorable target for the exact same reason)
+- Widowmaker: tracks your wall ride easily since riding is smooth and predictable - break her sightline with geometry
+- Sombra: hack turns Crossfade off entirely and drops you off the wall, EMP strips Sound Barrier. Hold Beat until after EMP is spent, keep a co-support or wall at your back
+- Bastion: his no-falloff Sentry hitscan is built to snipe "that one annoying Lucio" off a wall from across the map - don't give him a repeated clean sightline on your ride path
+- Symmetra: her turrets slow you to a crawl and out-damage your self-heal, stop riding into unscouted corners. She's also more likely to skip mobile backlines like you for a TP-bomb rather than commit to chasing you
+- Sojourn: if she's built 100% rail charge she can Overclock through your Beat cast and kill you before it completes, denying the barrier outright - don't be the isolated low-hp target when her rail is up
+- Winston/Hazard/Wrecking Ball: committed close-range pressure you can't outrun once caught - boop the jump-pack/engage commitment, don't try to duel
+- Roadhog: hooks you and you die, that's the whole interaction - never be the closest body to a hog with hook up
+- D.Va: a good one will pop Self-Destruct specifically to bait your Sound Barrier early, then just disengage the missile rush without trading - a forced Beat against a mobile tank isn't automatically good value
+- Sigma comps built as a dedicated counter-pick punish you hard by design - a team facing a heavy-Sigma draft without a Lucio to chase it down struggles specifically because nobody can run it down
+- Mercy: you win - your boop interrupts Resurrect through any mitigation in the game
+- Zenyatta: you win the geometry even though he wins the raw duel - displace him off highground, boop him out of Transcendence positioning (his own 1-tip guide warns Zen players about exactly this)
+- Moira: bad duel for you - Biotic Grasp out-sustains your self-heal and Fade escapes your boop. Bring a friend
+- Enemy Juno: Juno/Brig vs Lucio/Bap is considered a genuine skill matchup, not a hard counter either way - it's a positioning and cooldown-timing duel
+- Vendetta's Blade sunders through Beat's overhealth reduction just like it does Zarya bubble - don't expect your barrier to blunt it the way it blunts normal damage

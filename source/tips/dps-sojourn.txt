@@ -1,0 +1,41 @@
+Sojourn: Mid-line poke hitscan, not a high-ground hero - hold a static angle behind your tank, farm energy, and only pay the mobility cost for a deep angle once you have rail. Divide every fight into three phases: a. Pre-fight - stand where the fight will happen, poke to build charge & force cds b. Mid-fight - the instant someone commits irreversibly (ult drops, tank walks in), spend Power Slide on a NEW sightline, not on escape c. Post-fight - push to deny cds/stagger then reset to the same pre-fight spot. Fire a charged rail the moment you have it, don't hoard past ~80-100 energy. Before pressing Overclock, dump your current charge into a confirmed hit first - OC refills to full so you get a free charged shot at the top of the window. If you died holding 80 energy, that's a positioning error, not an aim error.
+- Energy decay kicks in a few seconds after your last gain and empties fast - any hit (barrier, deployable, turret) refreshes the timer, so land something during rotations instead of letting it drain.
+- Charged Shot is hitscan - immune to Matrix/Kinetic Grasp/Deflect/Javelin Spin (still blocked by barriers) - and pierces heroes, so line enemies up in a hallway for a double kill.
+- Charged Shot starts losing damage past 40m - don't count on a full-value hit at long range.
+- Power Slide passes through enemy bodies but is ended by Displace/Hack/Hinder/Sleep/Stun - Ram vortex, Orisa javelin and Ana dart all kill it mid-slide, so don't slide blind through those threats.
+- Disruptor Shot is armor-piercing with no crits - use it on armor instead of your primary. The orb needs LOS to land, but its AoE pierces barriers once it detonates.
+- Overclock is a "transformation" - not ended by Hack/Sleep/Stun/Displace. You can ult through a hack and finish it asleep.
+- 97+ stored energy: a near-full rail one-taps Tracer (175hp). Nothing else in the game dies to one Charged Shot without Overcharged.
+- Max charge headshot (180) leaves 225hp on 45, 250hp on 70 - both survive, so plan the follow-up before you fire.
+- Overcharged perk (take by default): max Charged Shot crit reaches 255 - one-shots every 250hp squishy.
+- Dual Thrusters (default major): second Power Slide charge - the difference between entering an angle and being able to leave it.
+- Anti-heal (global -30% non-tank/-15% tank) triggers off one rail tick - chip the target BEFORE the rail, not after, so the leftover HP heals at reduced rate.
+- Tanks are energy, not targets - armor guts your primary, so shoot tanks to fill rail charge and finish with Disruptor Shot (armor-piercing) instead of expecting a primary kill.
+- Push forward the instant enemy dive has spent its engage - Ball after Piledriver, Winston after Bubble, Doom after Block. That's your entry permission.
+- Bait Deflect: a charged rail visibly glows - hold it on a Genji with deflect up to draw his cd, then fire.
+- Rebind: SMG (primary) on right-click, hitscan rail on left-click - makes the flick your dominant motion.
+- Burst primary in ~9-shot bursts at range (spread maxes after 12 shots); inside 20m just hold it down.
+- Don't rush the rail - a fraction of a second of stillness before firing saves the whole fight's charge.
+- Disruptor Shot at your own feet is the correct anti-dive answer vs Genji dash/Winston jump/Reaper TP - orb, pre-aim head, slide out.
+- Don't fire rails below ~60 energy except to finish a confirmed kill.
+- Maps: Best Circuit Royal, Busan, Suravasa, Samoa, Paraiso - flat lanes and layered high ground reward the lateral escape. Worst Dorado, Watchpoint: Gibraltar, Hollywood - Widow/Ashe sightlines you can't contest, or too tight for 40m angles
+  Antarctic Peninsula: Sublevel and Labs are corridor fights decided at close range before rail ever charges - don't anchor a poke angle in either room
+  Samoa: hold the point-side building with the health pack for your angle; the staircase perch across the map is a great peek but strands you in the open the moment you disengage - don't camp it
+  Rialto: don't rely on the bridge stalemate to build charge - the constant cover-breaking denies sustained fire, find an angle you can actually hold
+  Route 66: split your time between the roof and the boardwalk-adjacent start position instead of committing to one flat sightline - it's too easy to Dynamite, ult, or flank around
+  Shambali Monastery: on Point 2, use Power Slide to dodge the right-side flank window that catches slower heroes rotating
+  Eichenwalde: hold the bridge for your angle, but expect to lose it the moment the fight pushes into the castle interior's turn-heavy corridors - rotate with the team instead of holding there
+  Hollywood: hold the point-one platform for your poke angle, then reposition immediately - you lose it once it's cleared and again once the fight moves into Stage 9's enclosed set
+  Paraiso: the mega-health-pack back alley on the favela stage is your best late-fight flank - slide-jump it to hit the backline instead of holding the front line
+  New Queen Street: you have no answer to the skywalk fights above and below the street - play the ground line and lean on teammates to contest the skywalk
+  Suravasa: this Flashpoint map has the largest point-to-point distance in the mode - use rail dash/Power Slide to actually close the gap, standing still is the punish here
+- Swap if: enemy runs the dive trio (Ball, Winston, Doom) or Hazard with nothing on your team to punish it - one horizontal escape and 225hp with no sustain loses that fight every time.
+- Pairs with: DMon and JQ (forward pressure creates your reposition window), Torb (best duo overall - two poke bodies + a turret), Bap (window one-shot: 120 body -> 240 through Amp Matrix), Lucio (out-rotates a Sigma shield you otherwise can't beat). Avoid stacking with a second long-range poke hero (Widow/Ashe) or a fully passive brawl tank - no commitment moment ever arrives.
+- Ball (+4.1), Winston (+3.8), Doom (+2.8), Hazard (+2.4): the whole dive quartet beats you - one horizontal escape, 225hp, no verticality.
+- Sigma (+1.6), DVA (+1.5): shield/Matrix problems, not kill threats - rotate around a static barrier, bait Matrix before rails.
+- Ram: Vortex cancels your slide mid-air - slide early or slide-and-jump out of the field at the last second.
+- Mauga (-8.6), Hog (-5.5): you eat both - biggest hitboxes, least verticality in the tank roster.
+- Genji (+3.6): Deflect eats your rail and he closes distance you can't escape vertically - don't hold an angle he can dash into uncontested.
+- Mercy (+4.3): a pocket denies every follow-up breakpoint and Res undoes a rail-spent pick.
+- LW (+4.2): Petal removes your target vertically, Life Grip removes it laterally - your orb doesn't pass through Petal, shoot the platform's edge instead.
+- Positioning (SPO/Kajor): don't stack on your team, because dive surrounds you there - but don't fully isolate either. Sit just off the team so you still get poked and packed, while denying cover to enemy off-angles.

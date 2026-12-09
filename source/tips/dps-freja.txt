@@ -1,0 +1,64 @@
+Freja: Recon poke sniper with dive-grade verticality - Revdraw crossbow + sticky Take Aim bolt, effective band 15-40m. Nicky's 3-rule framework: a. Fly high, stay alive - Updraft into angles enemies aren't tracking, they watch the ground not up b. Play the dash for cds not kills - every landed bolt that doesn't pick still forces a disengage that compounds later c. A greedy tank is a free punish - burst anyone stepping out of mitigation before it's back up. Golden rule: first dash for damage, second dash for escape, never both offensively. Take height before the fight starts, hold a repeatable angle, don't tank-spam - the damage number lies, tanks pay 40% less ult/perk charge.
+- Revdraw Crossbow can be fired while Take Aim reloads, so keep chip damage flowing during that window. It's an ordinary projectile - Defense Matrix, Kinetic Grasp, Deflect and Javelin Spin eat it whole, don't lean on it as a closer into those.
+- Take Aim's bolt sticks to enemies, terrain and barriers - Quick Dash refreshes it instantly but Updraft cancels it, which is the core kit tension every cast. A stuck bolt is removed if the target Phases (Wraith Form, Fade, translocate), so don't bank a combo on someone about to escape that way.
+- Dash with no directional input to vault straight up for free - it doesn't cost an Updraft charge, useful for reaching small ledges.
+- Updraft cancels Take Aim on activation and is loud - cancel the crest with a dash so you don't peak blind into a sightline.
+- Bola Shot instantly reloads both weapons on cast, so ult into a bolt combo is a real follow-up, not wasted overkill. It hinders (locks enemy mobility) and slows hard with no headshot bonus - aim centre mass, not for the head.
+- Bola's explosion also pulls nearby enemies toward the stuck target, not just a slow on the one hit - a mini Graviton-style suck. Worth firing into a clump even on a miss (Spilo, Yeatle).
+- 225 HP (Sojourn/Widow/Sombra/Pharah/Echo/Mercy/Kiriko/Lucio/Moira/Juno): two body bolts = 220, leaves 5 HP - no more two-tap post-nerf. Follow with one crossbow tick (248) or land the headshot direct (255) instead.
+- 250 HP (Cass/Ashe/76/Genji/Hanzo/Ana/Bap/Zen/Sierra/Emre/LW/Brig): two bolts+2 crossbows=276 kills; two bolts+1 crossbow=248 leaves them up. Headshot direct fixes it in one input.
+- 175 Tracer: bolt(110)+3 crossbows(194) kills; 2 crossbows only leaves 9.
+- Crossbow only, post-nerf: 8 body=224 (1 short of 225), 4 headshots=224 (1 short too) - count 9 body/5 head on a 225, 9 body on a 250.
+- Armor blunts your bolts hard - a direct Take Aim into an armored tank lands well short of the unarmored total, so don't expect the same breakpoints there. Against a soft tank body your full barrage cycle is a real DPS check; into armor it's much weaker, budget more shots.
+- Global -30% antiheal doesn't change the math, it changes the clock - a 225 left at 5 HP needs ~2x heal time to climb back over your breakpoint. Keep tapping, don't disengage on a "failed" combo.
+- Play the third prong: tank down main, dive DPS wide, you alone on a vertical angle in LOS of one support but not stacked in the clump. Pick the angle off enemy hitscan+dive positions before the fight, not habit.
+- Ult economy is her edge: Bounty Hunting keeps Bola charge flowing off final blows, so pros land noticeably more casts per game than most DPS - only Tracer matches it. Spend Bola to start fights, not save them. Farm charge on squishies, tanks pay 40% less.
+- Scope-cancel momentum stacking: tap Take Aim in the first ~0.3s of a jump/dash/Updraft and the height gained jumps up; chains jump>dash>scope>dash>scope. Late taps do nothing.
+- Never let the 1s Take Aim slow expire mid-air - pulse it (scope/unscope/scope) to hold altitude 4-5s.
+- S-key (backward) dashing gives far less crosshair displacement than W/strafe dashes - use it for three tight bolts instead of an evasive pattern.
+- Corner Updrafts: drift behind a wall first, Updraft there, hover, then crest - muffles the loud audio cue.
+- Dash-peek at close range: scope, fire, dash sideways, crossbow, repeat - never stand still scoped at 20% move speed in front of a hitscan.
+- Bunny-hop the dash landing: hold jump as you land out of Quick Dash to keep horizontal momentum instead of losing it to ground friction.
+- Play like a "Far Echo," not a duelist - keep range, control map sides, treat a fair grounded 1v1 as a last resort. Peek-a-boo, not a stand-and-trade.
+- Bait first, commit second: one bolt makes Genji Deflect, Reaper Wraith, Moira Fade, Kiriko TP/Suzu, Zen pop Trans, Tracer Recall (one landed bolt is basically her whole HP bar). Spend one, watch the cd burn, then dump everything.
+- Solo-Bola is correct, not greedy - it's a 200 dmg single-target ult you get 5-6x a game, using it on one walking support is fine.
+- Bola targets: immobile/committed only - bubble-less Winston, post-slam Ball, burrowing Venture at the emergence point, blocking Doom/Hazard. Pair with a teammate hinder (Cass nade, Mizuki chain) vs mobile targets since the pull only reaches 5m.
+- Dead advice to ignore: old guides say frost-slow him down for a Bola - Frostbolts are removed, the only real Ball counter left is Bola timed off a teammate hinder (Cass nade, Mizuki chain), there's no other answer in your kit.
+- Shields don't block a stuck bolt the way you'd think - if a Reinhardt/Brigitte is walking toward you with shield up, shoot the shield anyway. If they drop it to swing (Fire Strike/Whip Shot), the bolt that stuck to the shield still lands on them. Most Freyas are too scared to shoot shields at all - don't be (Asydix).
+- Doomfist/Hazard block punishment: there's a ~1s delay between Take Aim impact and its explosion. Land the bolt in the last half-second of their block and the explosion lands after the block expires or cancels, going through for full damage (Asydix).
+- Sombra: use crossbow spam, not Take Aim, to find her while invis - Take Aim locks you into one shot and no crossbow, crossbow keeps painting the area so you catch her the instant she decloaks (Asydix). Her drone also has a surprisingly big hitbox - don't waste a bolt or bola on it by accident.
+- Ping revealed targets - Recon's 3.5s reveal (refreshes on every damage instance while they stay under half HP) is only yours visually until you ping it.
+- Take height the instant Updraft is off cd at round start - most teams watch the tank at ground level, height alone breaks their tracking reps.
+- Won fight: don't chase, re-hover and hold the re-entry choke - your reveal is what stops an invisible regroup. Lost fight: your dash pair is the best DPS disengage in the poke bracket - a Freja who dies in a lost fight mis-sequenced, wasn't out-aimed.
+- Don't dump both dashes into a tank's active mitigation (Hog Take a Breather, Ram/Doom/Hazard block, Zarya bubble, Sigma shield, DM) - charges nothing but Zarya.
+- Freya's bad at shield/matrix break and doesn't feed ult charge well off tanks - avoid dash-spamming Orisa, D.Va, Reinhardt with shield up, Sigma with shield or Zarya even when they aren't actively mitigating, that's what the damage number lying looks like. Save dash resets for Winston without bubble, post-slam Ball, Roadhog and Mauga - those pools actually move (Spilo).
+- Don't hover without lateral cover vs a hitscan matchup - you're a 225 HP kite, Updraft near a wall you can drop behind.
+- Don't cast Bola in the open - 1.04s cast, 90% self-slow at the end, no abilities available, free kill for anything watching.
+- Don't assume the old two-tap - two body bolts on a 225 leaves 5 HP, commit the follow-up crossbow before you rotate off.
+- Minor perk: Relentless Barrage (76% pick) refunds bolts on direct hits - take it vs Roadhog/Mauga/Winston/Wrecking Ball for a sustained poke lane. Momentum Boost (24%) extends both dash distances - take it into dive comps, flat maps (Flashpoint/Push), or whenever your dashes are mostly spent as escapes.
+- Major perk: Aerial Recovery (73%) heals you while airborne off Updraft - the default vs hitscan/poke, turns chip damage into a free reset. Rising Winds (27%) gives a second Updraft charge with no height penalty - take it vs Winston/D.Va/Genji/Tracer or on maps with two roof lanes (Gibraltar, Shambali, Rialto).
+- Maps: Best Gibraltar, Ilios, Shambali, New Junk City, Oasis - height and roofs let her play over their sightlines. Worst Neon Junction, Runasapi, Lijiang Tower - flat, tight, forced frontal contests punish a 1s scope slow. Escort/Control > Flashpoint > Hybrid/Push.
+  Ilios: Ruins' ledge above the point is standable cover without spending a cooldown; Well's three roof tiers let you escalate a level each time the enemy adapts.
+  Shambali/Rialto/Junkertown: hold the rooftops and scope-pulse between dash recharges - Rialto specifically denies Widow the flat duel she wants.
+  King's Row/Midtown: the first choke funnels bodies into your splash radius; Midtown's spawn-exit peek is free ult charge at round start.
+  Circuit Royal: hover-peek the long defense lane instead of body-peeking - showing your full silhouette to an Ashe there is a free trade for her.
+  Push/Flashpoint (Neon Junction, Runasapi): flat, forced frontal fights are her floor - nowhere to break line of sight during the scope slow.
+- Swap if: enemy runs Sombra (translocate dodges the fuse and escapes the bola, no CC in your kit to answer) plus Illari (pylon out-sustains your chip and contests your hover) - your two hardest individual counters together, no ground game to fall back on.
+- Pairs with: D.Mon (53.6% duo, best tank), Zenyatta (53.6% - Discord pushes a 220 double-bolt over the 225 line), Symmetra/Torbjörn (53.8% each - both hold a choke your bolts funnel into). Mizuki's chain and Cassidy's nade are the hinder setups that land Bola on mobile targets. Anti-synergy: a second air hero (Pharah/Echo) sharing your skybox and hitscan counter, any comp that wants you inside the 5-man clump.
+- Sombra: your hardest matchup (+4.9) - no CC, 225 HP, translocate escapes the fuse. Disappears from pro lobbies whenever Freja is banned.
+- Illari: worst matchup in the game for her (+9.4) - pylon out-sustains chip, hitscan contests your hover.
+- D.Va: hardest tank (+8.2) - Matrix eats bolts outright, Boosters close 20m before your dash pays for itself. Hold distance like vs a Hog hook.
+- Ashe/Cassidy: hitscan two-taps while you're at 20% move speed scoped - peek Ashe only at full HP, once per cd cycle.
+- Pharah/Echo: your easiest matchup (+7.4 vs Pharah) - both 225 HP no self-heal, meet them in the air and close distance to shorten your lead.
+- Widow/Hanzo: beat from an Updraft angle - they've drilled flat tracking, not vertical. Two-shot a 225 Widow with one headshot direct.
+- Emre: the exception among hitscan threats - his ult turns him into a slow silhouette in the sky, the exact profile you're best at.
+- Tracer/Genji: lose on flat maps with no verticality to exploit.
+- Juno: regenerates through a double-bolt because Glide Boost triggers her passive regen.
+- Kiriko: Suzu cleanses a stuck bolt or Bola entirely - bait it with one bolt first.
+- Ana: not the hard-counter reputation suggests, but her sniper perk shreds a 225 pool - check the scoreboard for it.
+- Mercy: self-heals through the 5 HP gap a double-bolt leaves.
+- Moira: fades out of everything, including the ult.
+- Roadhog/Mauga: your Barrage farm, but don't peek Mauga into Cardiac Overdrive.
+- Zarya: punishes undisciplined bolts - track her bubble timing, burst in the gap.
+- Ramattra: reworked vortex catching you mid-air is a death sentence - hold a dash for it.
+- Orisa/Sigma/Reinhardt/Wrecking Ball: shield/matrix walls for your bolt - shoot them only as filler.
